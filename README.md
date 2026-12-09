@@ -7,7 +7,7 @@ The default source for [FruitBasket](https://github.com/hadobedo/FruitBasket), t
 | --- | --- |
 | `Release` | the source's name |
 | `Packages` | one stanza per package: name, version, description, depends, file, size, SHA256 |
-| `apps/<slug>/<slug>_<version>.elf` | the package: an app, a payload, or FruitBasket system (`phoned`) |
+| `apps/<slug>/<slug>_<version>_<sha8>.elf` | the package: an app, a payload, or FruitBasket system (`phoned`) |
 | `apps/<slug>/icon.bc7` | its icon (optional) |
 
 Don't edit these by hand: `make repo` in FruitBasket writes them.
