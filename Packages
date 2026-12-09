@@ -16,9 +16,9 @@ Description: Your Jellyfin music in the car
 Changes: First release
 Icon: apps/fruityfish/icon.bc7
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.1_b81d6d35.elf
+Filename: apps/fruityfish/fruityfish_0.1_ca4c50fe.elf
 Size: 425696
-SHA256: b81d6d3510fa9c72d1ed158412d8cda60ba4c596c914142b7bb3cd3339cd89e6
+SHA256: ca4c50fe99bf3d9d5a67a0df5e266ffc041284d5891a744722ca704df6c5f427
 
 Package: fruityfish_radio
 Version: 0.1
@@ -75,9 +75,9 @@ Description: Runs FruitBasket and your phone apps in the game. Updates when the 
 Kind: host
 Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.1_3ed129d2.elf
+Filename: apps/phoned/phoned_0.1_66dbc88f.elf
 Size: 1149912
-SHA256: 3ed129d2053135f8b1f0a9c8a0db82d08c02e37beedddf481e871be3aec1c2d9
+SHA256: 66dbc88fd84a6e7906c8c60cc05d3cfdc3814b3be05ba454d6a478aff7e45187
 
 Package: ps5_mvfg
 Version: test32
