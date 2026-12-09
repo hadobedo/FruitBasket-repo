@@ -6,7 +6,7 @@ Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon.bc7
 Filename: apps/fruitbasket/fruitbasket_0.1.elf
 Size: 856440
-SHA256: 8f277daf4d5eeb10c7d450ffb56fbb93d928f612122c74c4486cf595a820abb2
+SHA256: 24e7b23b3ab16cb67c4624f3dcceb1f4f1a22e63ca4f49a654f3c7544297605a
 
 Package: hello
 Version: 0.1
@@ -15,7 +15,7 @@ Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
 Filename: apps/hello/hello_0.1.elf
 Size: 260752
-SHA256: 0394779249c04e73fd03f434627ac18f6612021b6c07014b21f28d95c4597229
+SHA256: dbb1800126f74a2434f6f20489905ba5fc10d6fce8f7235cd56ce4554c872e6b
 
 Package: jfm
 Version: 0.1
@@ -27,7 +27,7 @@ Icon: apps/jfm/icon.bc7
 Depends: jfm_radio
 Filename: apps/jfm/jfm_0.1.elf
 Size: 409312
-SHA256: 700b8c7c794824ff4e41d414a3dd94f5ce7f9863ecb7c645773200be1a594b44
+SHA256: f970708c44ee83e4f21ceec13953678bac290673d7f6fad068ce81337b55c46e
 
 Package: jfm_radio
 Version: 0.1
@@ -46,14 +46,14 @@ SHA256: 42c3f33ae6db0e1083b64da55daad2ae6ca70b780131903dbe20479896f982e4
 Package: mvfg
 Version: 0.1
 Date: 2026-12-09
-Name: ps5-mvfg (hadobedo)
+Name: ps5-mvfg (fork)
 Description: ps5-mvfg's frame generation menu on the phone
 Changes: First release
 Icon: apps/mvfg/icon.bc7
 Depends: ps5_mvfg
 Filename: apps/mvfg/mvfg_0.1.elf
-Size: 475456
-SHA256: b9f72140e858515c18a5824a1ba31d458c72791dd2d98fae8f3ebc97d6b6f77e
+Size: 442688
+SHA256: a2ec49d6c86149f0c67c88ef158c9ae6f461b105430470e82159afe7af5e99e4
 
 Package: phoned
 Version: 0.1
@@ -65,12 +65,12 @@ Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
 Filename: apps/phoned/phoned_0.1.elf
 Size: 1133496
-SHA256: 1aa31105c63296c786693bbe9d01763a1131850da548450eae88a3f8b3c6ac7d
+SHA256: b56f3e94950fe7651f78d50a0b95e7f97882c8d5cd51dfa6a48ebf7e5d8e45c4
 
 Package: ps5_mvfg
 Version: test32
 Date: 2026-12-09
-Name: ps5-mvfg (hadobedo) payload
+Name: ps5-mvfg (fork) payload
 Description: Frame generation for GTA VI (MVFG). Starts with phoned, before the game
 Changes: Base PS5 test build 32 (main V0.10 TEST 5Y + my PRs + #236 + #242 + #243, phone menu mirror)
 Kind: payload
