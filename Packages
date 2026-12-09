@@ -51,9 +51,9 @@ Description: ps5-mvfg's frame generation menu on the phone
 Changes: First release
 Icon: apps/mvfg/icon.bc7
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_96090208.elf
-Size: 442688
-SHA256: 960902083ebf45f7d6012e55c81e708e289cd0329e35602e298f708720382b47
+Filename: apps/mvfg/mvfg_0.1_bbe731e3.elf
+Size: 442848
+SHA256: bbe731e3692fd65225fd7ad5f77fd7140cf31e2036cf36367c3b07e545e42efb
 
 Package: phoned
 Version: 0.1
