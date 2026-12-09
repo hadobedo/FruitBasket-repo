@@ -4,9 +4,9 @@ Date: 2026-12-09
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon.bc7
-Filename: apps/fruitbasket/fruitbasket_0.1_2a4e35b6.elf
+Filename: apps/fruitbasket/fruitbasket_0.1_d42802eb.elf
 Size: 856520
-SHA256: 2a4e35b6d212349cafebe37df2aa61c503601b6a68c77e1a08e0e1738f95a79e
+SHA256: d42802eb4c978f3aacfe8c6bc5d494c24185c322aed6cb32aaf709ed1cba549b
 
 Package: fruityfish
 Version: 0.1
@@ -16,9 +16,9 @@ Description: Your Jellyfin music in the car
 Changes: First release
 Icon: apps/fruityfish/icon.bc7
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.1_8204e75d.elf
+Filename: apps/fruityfish/fruityfish_0.1_b1d63067.elf
 Size: 409312
-SHA256: 8204e75dbfa81f98012b089a5d3c2c9687faef5608a2f7c46bf312629c31d05d
+SHA256: b1d63067d3228c5df37e2ceed5ec3ff40ca97aca132f85c91127d5cb2322de49
 
 Package: fruityfish_radio
 Version: 0.1
@@ -30,18 +30,18 @@ Start: game
 Stop: clean
 Running: udp 9118
 Homepage: https://github.com/hadobedo/FruityFish
-Filename: apps/fruityfish_radio/fruityfish_radio_0.1_fd57e441.elf
+Filename: apps/fruityfish_radio/fruityfish_radio_0.1_3101a039.elf
 Size: 256952
-SHA256: fd57e44161b8e776791af5066c483e77222e8b0c8d2591f11a18742553202e68
+SHA256: 3101a0393929649c523a8728c89618b532b92955a96a4c98bf05c2130956f3bc
 
 Package: hello
 Version: 0.1
 Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
-Filename: apps/hello/hello_0.1_92ae83a8.elf
+Filename: apps/hello/hello_0.1_e60db153.elf
 Size: 260752
-SHA256: 92ae83a842dda3a1077364fbae9d30ccf9eee58e8fdf9e88acc11350179a9d7d
+SHA256: e60db1530b18af86ac99461b5e541a4142b4446222fd13c4f874a356f366bb85
 
 Package: mvfg
 Version: 0.1
@@ -51,9 +51,9 @@ Description: ps5-mvfg's frame generation menu on the phone
 Changes: First release
 Icon: apps/mvfg/icon.bc7
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_7172a1fb.elf
+Filename: apps/mvfg/mvfg_0.1_96090208.elf
 Size: 442688
-SHA256: 7172a1fbc250567d70f28c7f8184f72f17ee490733962f1134bf0635ffd79e14
+SHA256: 960902083ebf45f7d6012e55c81e708e289cd0329e35602e298f708720382b47
 
 Package: phoned
 Version: 0.1
@@ -63,9 +63,9 @@ Description: phoned: hooks the game and runs the phone apps. Updates when the ga
 Kind: host
 Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.1_72d030b5.elf
+Filename: apps/phoned/phoned_0.1_2b83bcec.elf
 Size: 1133496
-SHA256: 72d030b5b2f43e232543931501dd6e2b0d71553f3d964302a1a3585506642841
+SHA256: 2b83bcec4189a78b1ba3e592949dcd4f39e0a7c6719b0a4fc665a38a4afed592
 
 Package: ps5_mvfg
 Version: test32
