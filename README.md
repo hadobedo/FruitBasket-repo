@@ -16,7 +16,7 @@ Don't edit these by hand: `make repo` in FruitBasket writes them.
 
 Packages here must be free software: source public under an OSI-approved license, built from that source.
 
-1. Make the app with the FruitBasket SDK ([Make an app](https://github.com/hadobedo/FruitBasket#make-an-app)).
+1. Make the app with the FruitBasket SDK ([Make an app](https://github.com/hadobedo/FruitBasket#make-a-package)).
 2. Publish a release on your app's GitHub repo with the ELF attached.
 3. Open an issue or a PR here with the link to that repo, its license and the release asset's name.
 
@@ -34,8 +34,8 @@ Push `my-repo` to a public GitHub repo, then add its page, `https://github.com/<
 `/data/fruitbasket/sources.txt` on the console (one URL per line). FruitBasket reads the files of its default branch
 (`https://github.com/<you>/<repo>/tree/<branch>` for another). Any HTTPS or HTTP server works too.
 
-Run `make repo` again for each new version: it adds the new ELF, removes the old one and updates `Packages`.
-Players see the update in Installed.
+Run `make repo` again for each new version: it adds the new ELF, keeps the one before (for lists fetched earlier),
+and updates `Packages`. Players see the update in Installed.
 
 ## License
 
