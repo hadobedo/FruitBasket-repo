@@ -55,6 +55,18 @@ Filename: apps/mvfg/mvfg_0.1_54dd8916.elf
 Size: 442848
 SHA256: 54dd89164c67da79e0eb114b378201acd6e264d8bd130b7af69d07d32295c4fa
 
+Package: mvfg_main
+Version: 0.1
+Date: 2026-12-09
+Name: ps5-mvfg
+Description: ps5-mvfg's frame generation menu on the phone
+Changes: First release
+Icon: apps/mvfg_main/icon.bc7
+Depends: ps5_mvfg_main
+Filename: apps/mvfg_main/mvfg_main_0.1_d4cee159.elf
+Size: 442848
+SHA256: d4cee1595714650060605d2f2209faae5b307be946fc72d44f110126a2d66f84
+
 Package: phoned
 Version: 0.1
 Date: 2026-12-09
@@ -81,4 +93,18 @@ Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
 Size: 20371328
 SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
+
+Package: ps5_mvfg_main
+Version: 0.10-test5v
+Date: 2026-12-09
+Name: ps5-mvfg payload
+Description: Frame generation for GTA VI (MVFG) by Sword_PDF. Starts with FruitBasket, before the game
+Kind: payload
+Start: boot
+Stop: kill
+Running: name auto-ps5-mvfg.elf; lock /data/ps5-fg/state/auto.pid
+Homepage: https://github.com/mastersword64/ps5-mvfg
+Filename: apps/ps5_mvfg_main/ps5_mvfg_main_0.10-test5v_837a4532.elf
+Size: 20322240
+SHA256: 837a4532facc0ae80c6becfd975571bc9ab4b16fdda7614a52a4503a218876a4
 
