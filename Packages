@@ -4,9 +4,9 @@ Date: 2026-12-09
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon.bc7
-Filename: apps/fruitbasket/fruitbasket_0.1_9e4a5afb.elf
-Size: 856440
-SHA256: 9e4a5afb8816a3b5bfc6e3b5292b2f4485e3cc083dd04d0b641dc8d144552718
+Filename: apps/fruitbasket/fruitbasket_0.1_93ad0ec8.elf
+Size: 856512
+SHA256: 93ad0ec8b4efdc1ccca42b1c389c0c24bf243e82f2bba38eb7533ef8ffe6e38e
 
 Package: fruityfish
 Version: 0.1
@@ -63,9 +63,9 @@ Description: phoned: hooks the game and runs the phone apps. Updates when the ga
 Kind: host
 Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.1_f17c1627.elf
+Filename: apps/phoned/phoned_0.1_655bb384.elf
 Size: 1133496
-SHA256: f17c16274564e86a6e677acbab6c04057880459d4568778128c4474bc5302245
+SHA256: 655bb3844faee53d86b40ade71b510c8b60eafe16be53e51ae2479a991db4978
 
 Package: ps5_mvfg
 Version: test32
@@ -81,3 +81,4 @@ Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
 Size: 20371328
 SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
+
