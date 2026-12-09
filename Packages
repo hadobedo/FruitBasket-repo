@@ -5,8 +5,8 @@ Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon.bc7
 Filename: apps/fruitbasket/fruitbasket_0.1.elf
-Size: 856376
-SHA256: b490c7c391ca9bc13e476a863341b773dec634ea85ec251790117bea7165f113
+Size: 856440
+SHA256: 8f277daf4d5eeb10c7d450ffb56fbb93d928f612122c74c4486cf595a820abb2
 
 Package: hello
 Version: 0.1
@@ -41,7 +41,7 @@ Running: udp 9118
 Homepage: https://github.com/hadobedo/FruityFish
 Filename: apps/jfm_radio/jfm_radio_0.1.elf
 Size: 256888
-SHA256: 118dd86a7461735a81b03cbb76f1792e97a543a33a6e3b4ebc64f9115a07aa89
+SHA256: 42c3f33ae6db0e1083b64da55daad2ae6ca70b780131903dbe20479896f982e4
 
 Package: mvfg
 Version: 0.1
@@ -65,7 +65,7 @@ Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
 Filename: apps/phoned/phoned_0.1.elf
 Size: 1133496
-SHA256: cfe29d2f63b59c5599023592c96f408258675aea174a48d4b1201662a9b3848b
+SHA256: 1aa31105c63296c786693bbe9d01763a1131850da548450eae88a3f8b3c6ac7d
 
 Package: ps5_mvfg
 Version: test32
@@ -80,4 +80,5 @@ Homepage: https://github.com/hadobedo/ps5-mvfg
 Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
 Size: 20371328
 SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
+Stop: kill
 
