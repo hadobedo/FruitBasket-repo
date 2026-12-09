@@ -4,9 +4,9 @@ Date: 2026-12-09
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon.bc7
-Filename: apps/fruitbasket/fruitbasket_0.1_d73efb92.elf
-Size: 872904
-SHA256: d73efb9287ebbacae341d8393840bbff32ddf714a0046c867132318b7a496300
+Filename: apps/fruitbasket/fruitbasket_0.1_065f88ca.elf
+Size: 872936
+SHA256: 065f88ca471b6d17338f5a2de1afa0ed716dfe86baf8b77c64dedaac5fd00a17
 
 Package: fruityfish
 Version: 0.1
@@ -16,9 +16,9 @@ Description: Your Jellyfin music in the car
 Changes: First release
 Icon: apps/fruityfish/icon.bc7
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.1_dd969fc7.elf
-Size: 409312
-SHA256: dd969fc7d49b574476e74a07f86a57189b017aa393798bcb56a073706d974ddd
+Filename: apps/fruityfish/fruityfish_0.1_d3d2b11e.elf
+Size: 360040
+SHA256: d3d2b11e5933442be9f0d4406fdcd84f95747fcc745df3f11a5e26f724c218f7
 
 Package: fruityfish_radio
 Version: 0.1
@@ -63,9 +63,9 @@ Description: Runs FruitBasket and your phone apps in the game. Updates when the 
 Kind: host
 Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.1_39f7e5e3.elf
+Filename: apps/phoned/phoned_0.1_3ed129d2.elf
 Size: 1149912
-SHA256: 39f7e5e35d4509377800afa740429a2449a4de0a4da48a5c8558f87565d1b9c6
+SHA256: 3ed129d2053135f8b1f0a9c8a0db82d08c02e37beedddf481e871be3aec1c2d9
 
 Package: ps5_mvfg
 Version: test32
