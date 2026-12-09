@@ -16,9 +16,9 @@ Description: Your Jellyfin music in the car
 Changes: First release
 Icon: apps/fruityfish/icon.bc7
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.1_d3d2b11e.elf
-Size: 360040
-SHA256: d3d2b11e5933442be9f0d4406fdcd84f95747fcc745df3f11a5e26f724c218f7
+Filename: apps/fruityfish/fruityfish_0.1_a358ec50.elf
+Size: 425696
+SHA256: a358ec50aa4dd33c2a8c0f5aba3693c6de3e820c7a34d89cbf96f43096819257
 
 Package: fruityfish_radio
 Version: 0.1
