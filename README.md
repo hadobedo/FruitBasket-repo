@@ -1,26 +1,27 @@
 # FruitBasket-repo
 
-The default source for [FruitBasket](https://github.com/hadobedo/FruitBasket), the app store for the GTA VI phone
+The default source for [FruitBasket](https://github.com/hadobedo/FruitBasket), the package manager for the GTA VI phone
 (PS5). FruitBasket reads it straight from `https://github.com/hadobedo/FruitBasket-repo`.
 
 | file | what |
 | --- | --- |
 | `Release` | the source's name |
-| `Packages` | one stanza per app: name, version, description, file, size, SHA256 |
-| `apps/<slug>/<slug>_<version>.elf` | the app |
-| `apps/<slug>/icon.bc7` | its store icon (optional) |
+| `Packages` | one stanza per package: name, version, description, depends, file, size, SHA256 |
+| `apps/<slug>/<slug>_<version>.elf` | the package: an app, a payload, or FruitBasket system (`phoned`) |
+| `apps/<slug>/icon.bc7` | its icon (optional) |
 
 Don't edit these by hand: `make repo` in FruitBasket writes them.
 
-## Add your app here
+## Add your package here
 
-Apps here must be free software: source public under an OSI-approved license, built from that source.
+Packages here must be free software: source public under an OSI-approved license, built from that source.
 
 1. Make the app with the FruitBasket SDK ([Make an app](https://github.com/hadobedo/FruitBasket#make-an-app)).
 2. Publish a release on your app's GitHub repo with the ELF attached.
 3. Open an issue or a PR here with the link to that repo, its license and the release asset's name.
 
-Payloads without a phone app work the same way (they're listed as payloads, started at boot or at install).
+Payloads without a phone app work the same way: started at boot, with the game or at install. Give yours a
+single-instance check and say how to see it (`running`), so FruitBasket never sends it twice.
 
 ## Host your own repo
 

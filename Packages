@@ -5,8 +5,8 @@ Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon.bc7
 Filename: apps/fruitbasket/fruitbasket_0.1.elf
-Size: 757680
-SHA256: 5325ec5479b7c74fe8b6903ae0696ea0594d5dc1e76bdd43a2b459f17280df6c
+Size: 856376
+SHA256: b490c7c391ca9bc13e476a863341b773dec634ea85ec251790117bea7165f113
 
 Package: hello
 Version: 0.1
@@ -14,8 +14,8 @@ Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
 Filename: apps/hello/hello_0.1.elf
-Size: 244336
-SHA256: f35a5062d627a666c1fc557a4a1edf2e93c7895834346c936cad55740e6fa21e
+Size: 260752
+SHA256: 0394779249c04e73fd03f434627ac18f6612021b6c07014b21f28d95c4597229
 
 Package: jfm
 Version: 0.1
@@ -26,8 +26,8 @@ Changes: First release
 Icon: apps/jfm/icon.bc7
 Depends: jfm_radio
 Filename: apps/jfm/jfm_0.1.elf
-Size: 392896
-SHA256: 8e5fe4896a3e26623c4725c9da1d484b6ec7a56f3bdf5d2dd421c26f7bbe8173
+Size: 409312
+SHA256: 700b8c7c794824ff4e41d414a3dd94f5ce7f9863ecb7c645773200be1a594b44
 
 Package: jfm_radio
 Version: 0.1
@@ -36,10 +36,12 @@ Name: FruityFish radio
 Description: Plays your Jellyfin music on the car radio
 Kind: payload
 Start: game
+Stop: clean
+Running: udp 9118
 Homepage: https://github.com/hadobedo/FruityFish
 Filename: apps/jfm_radio/jfm_radio_0.1.elf
-Size: 256752
-SHA256: f65c6f785a9e73f74ebfbd7315c6097a5d4ed146eb778082d7785b9c742341bb
+Size: 256888
+SHA256: 118dd86a7461735a81b03cbb76f1792e97a543a33a6e3b4ebc64f9115a07aa89
 
 Package: mvfg
 Version: 0.1
@@ -50,19 +52,32 @@ Changes: First release
 Icon: apps/mvfg/icon.bc7
 Depends: ps5_mvfg
 Filename: apps/mvfg/mvfg_0.1.elf
-Size: 442656
-SHA256: b29adae509b60063869ef332c972dc69c30d45657382385bd5d6bf1eef388395
+Size: 475456
+SHA256: b9f72140e858515c18a5824a1ba31d458c72791dd2d98fae8f3ebc97d6b6f77e
+
+Package: phoned
+Version: 0.1
+Date: 2026-12-09
+Name: FruitBasket system
+Description: phoned: hooks the game and runs the phone apps. Updates when the game is closed
+Kind: host
+Restart: recommended
+Homepage: https://github.com/hadobedo/FruitBasket
+Filename: apps/phoned/phoned_0.1.elf
+Size: 1133496
+SHA256: cfe29d2f63b59c5599023592c96f408258675aea174a48d4b1201662a9b3848b
 
 Package: ps5_mvfg
-Version: test31
+Version: test32
 Date: 2026-12-09
 Name: ps5-mvfg (hadobedo) payload
 Description: Frame generation for GTA VI (MVFG). Starts with phoned, before the game
-Changes: Base PS5 test build 31 (main V0.10 TEST 2 + my PRs + #181 + #192, VRR pacing, lighter shadows)
+Changes: Base PS5 test build 32 (main V0.10 TEST 5Y + my PRs + #236 + #242 + #243, phone menu mirror)
 Kind: payload
 Start: boot
+Running: name auto-ps5-mvfg.elf; lock /data/ps5-fg/state/auto.pid
 Homepage: https://github.com/hadobedo/ps5-mvfg
-Filename: apps/ps5_mvfg/ps5_mvfg_test31.elf
-Size: 23107256
-SHA256: 0d66edd7818e72c2dc11ff012f652eedee4c1673ba9f266d0253b83b382c6f39
+Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
+Size: 20371328
+SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 
