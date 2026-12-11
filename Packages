@@ -10,33 +10,33 @@ Size: 873904
 SHA256: 3add69fd598034fb0b7d0498174130a72ef05606708ecde3baeedd26f6654d78
 
 Package: fruityfish
-Version: 0.2.1
+Version: 0.2.2
 Date: 2026-12-11
 Name: FruityMusic
 Description: Your music on the radio: Jellyfin, Plex, files on the console or a USB drive
-Changes: The radio now updates while you play (FruitBasket 0.2.1). Game stations play on the controller on foot again, and show station arrows for Prev / Next
+Changes: Game sounds no longer muffled on foot (a switch in Settings), Off for on foot / in a vehicle, DualSense fixes, and opening Settings no longer changes the station
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.1_586da709.elf
-Size: 1232840
-SHA256: 586da709311656860663235d41edc77df7f41694ccd3775e81ccca20a37e38ee
+Filename: apps/fruityfish/fruityfish_0.2.2_5bcb7914.elf
+Size: 1233056
+SHA256: 5bcb79143d72436db24ca33c430810e1d24f34ac1c9c0d39f3d3835636b73c45
 
 Package: fruityfish_radio
-Version: 0.2.1
+Version: 0.2.2
 Date: 2026-12-11
 Name: FruityMusic radio
 Description: Plays your Jellyfin, Plex or local music on the GTA VI radio
-Changes: Now updates while you play (FruitBasket 0.2.1). Game stations play on the controller on foot again
+Changes: Game sounds no longer muffled on foot. DualSense fixes (TV bleed, crackle, drift, the pop getting in / out). Keeps playing after an update
 Kind: payload
 Start: game
 Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.1_6cfedb03.elf
-Size: 961968
-SHA256: 6cfedb03b7731675e8fc95a40640e2146261045b0eeb66e98ac18f544d6bcb4d
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2.2_2541f539.elf
+Size: 963120
+SHA256: 2541f53996efd6d494403ab26a83e4da1692346e8c9700232aa94596535d7936
 
 Package: hello
 Version: 0.1
@@ -99,3 +99,4 @@ Size: 20371328
 SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
 Update: takeover
+
