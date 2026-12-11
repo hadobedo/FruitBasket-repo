@@ -76,9 +76,9 @@ Description: Runs FruitBasket and your phone apps in the game. Updates while the
 Kind: host
 Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.1_c6d91993.elf
-Size: 1202168
-SHA256: c6d919930006102f5d0d2a66ac7e0d064e4f7bc04b9c07634facf4cd7d61d31f
+Filename: apps/phoned/phoned_0.2.1_fe21c0be.elf
+Size: 1202208
+SHA256: fe21c0be8665dda266e82289361cefa87d60f08fccdcebc3b91d2af9b84b15e6
 
 Package: ps5_mvfg
 Version: test32
