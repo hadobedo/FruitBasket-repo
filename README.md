@@ -16,12 +16,11 @@ Don't edit these by hand: `make repo` in FruitBasket and this repo's update work
 
 Packages here must be free software: source public under an OSI-approved license, built from that source.
 
-1. Make the app with the FruitBasket SDK ([Make an app](https://github.com/hadobedo/FruitBasket#make-a-package)).
-2. Publish a release on your app's GitHub repo with the ELF attached. A phone app also attaches the `app.json` and
-   `icon.bc7` from its build.
-3. Open an issue or a PR here with the link to that repo, its license and the release asset's name.
+1. Make the app with the [FruitBasket SDK](https://github.com/hadobedo/FruitBasket#publish-your-app).
+2. Run `make release` and attach just `build/install-<APP>.elf` to a GitHub release. Payloads attach their ELF.
+3. Open an issue or a PR here with the link to your repo, its license and the file's name.
 
-Once it's listed, each new release reaches this repo by itself within the hour.
+Once it's listed, each new release should show up here within the hour.
 
 Payloads without a phone app work the same way: started at boot, with the game or at install. Give yours a
 single-instance check and say how to see it (`running`), so FruitBasket never sends it twice.
