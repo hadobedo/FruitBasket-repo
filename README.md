@@ -39,6 +39,19 @@ Push `my-repo` to a public GitHub repo, then add its page, `https://github.com/<
 Run `make repo` again for each new version: it adds the new ELF, keeps the one before (for lists fetched earlier),
 and updates `Packages`. Players see the update in Installed.
 
+## Source
+
+Every ELF here is built from public source. Each release's source is tagged in its repo.
+
+| package | source | license |
+| --- | --- | --- |
+| `phoned`, `fruitbasket`, `hello`, `mvfg` | [FruitBasket](https://github.com/hadobedo/FruitBasket) | GPL-3.0 |
+| `fruityfish`, `fruityfish_radio` | [FruityMusic](https://github.com/hadobedo/FruityMusic) | GPL-3.0 |
+| `pedswap` | [PedSwitcher](https://github.com/hadobedo/PedSwitcher) | GPL-3.0 |
+| `ps5_mvfg` | [ps5-mvfg (fork)](https://github.com/hadobedo/ps5-mvfg) (`ps5_mvfg_testNN.elf` = tag `base-ps5-testNN`), from Sword_PDF's [ps5-mvfg](https://github.com/mastersword64/ps5-mvfg) | GPL-3.0 |
+
 ## License
 
-The apps are under their own licenses (see each app's source). This index: GPL-3.0, as FruitBasket.
+The apps are under their own licenses (see the table above). This index: GPL-3.0, as FruitBasket.
+
+Not affiliated with Rockstar Games, Take-Two or Sony. GTA and iFruit are trademarks of Take-Two Interactive.
