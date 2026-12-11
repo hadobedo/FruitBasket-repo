@@ -10,30 +10,31 @@ Size: 873904
 SHA256: 31ab399d65dcc7e683034be666969e98c512afcc505d233842794c80e843536b
 
 Package: fruityfish
-Version: 0.1
-Date: 2026-12-09
-Name: FruityFish
-Description: Your Jellyfin music in the car
-Changes: First release
-Icon: apps/fruityfish/icon.bc7
+Version: 0.2
+Date: 2026-12-11
+Name: FruityMusic
+Description: Your music on the radio: Jellyfin, Plex, files on the console or a USB drive
+Changes: FruityMusic: Plex and local files besides Jellyfin; albums and artists; a new look
+Icon: apps/fruityfish/icon_e355f1725a9f.bc7
+IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.1_ca4c50fe.elf
-Size: 425696
-SHA256: ca4c50fe99bf3d9d5a67a0df5e266ffc041284d5891a744722ca704df6c5f427
+Filename: apps/fruityfish/fruityfish_0.2_8c17be81.elf
+Size: 1215696
+SHA256: 8c17be818c7ce24336a0e1f51f85df1821ed98908aa0b65fc20335b69b56940d
 
 Package: fruityfish_radio
-Version: 0.1
-Date: 2026-12-09
-Name: FruityFish radio
-Description: Plays your Jellyfin music on the car radio
+Version: 0.2
+Date: 2026-12-11
+Name: FruityMusic radio
+Description: Plays your Jellyfin, Plex or local music on the car radio
 Kind: payload
 Start: game
 Stop: clean
 Running: udp 9118
 Homepage: https://github.com/hadobedo/FruityFish
-Filename: apps/fruityfish_radio/fruityfish_radio_0.1_3101a039.elf
-Size: 256952
-SHA256: 3101a0393929649c523a8728c89618b532b92955a96a4c98bf05c2130956f3bc
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2_c0cfdfb3.elf
+Size: 929736
+SHA256: c0cfdfb33985e5f111c571e85729c988bef15c17553f99d69c2ff4a47c06b3ee
 
 Package: hello
 Version: 0.1
