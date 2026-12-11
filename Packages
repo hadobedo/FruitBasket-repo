@@ -1,12 +1,13 @@
 Package: fruitbasket
-Version: 0.1
-Date: 2026-12-09
+Version: 0.2.0
+Date: 2026-12-11
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
-Icon: apps/fruitbasket/icon.bc7
-Filename: apps/fruitbasket/fruitbasket_0.1_05f7375e.elf
-Size: 872928
-SHA256: 05f7375ef3d9ccec8058aace0efe267295531284dd86dd46e41c169cb2f0efb9
+Icon: apps/fruitbasket/icon_f41801919531.bc7
+IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
+Filename: apps/fruitbasket/fruitbasket_0.2.0_31ab399d.elf
+Size: 873904
+SHA256: 31ab399d65dcc7e683034be666969e98c512afcc505d233842794c80e843536b
 
 Package: fruityfish
 Version: 0.1
@@ -39,9 +40,9 @@ Version: 0.1
 Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
-Filename: apps/hello/hello_0.1_e60db153.elf
-Size: 260752
-SHA256: e60db1530b18af86ac99461b5e541a4142b4446222fd13c4f874a356f366bb85
+Filename: apps/hello/hello_0.1_58cbaee4.elf
+Size: 261632
+SHA256: 58cbaee4a875cd3e236d3587a9152152434154c21764fb844f093966861bcc27
 
 Package: mvfg
 Version: 0.1
@@ -49,23 +50,24 @@ Date: 2026-12-09
 Name: ps5-mvfg (fork)
 Description: ps5-mvfg's frame generation menu on the phone
 Changes: First release
-Icon: apps/mvfg/icon.bc7
+Icon: apps/mvfg/icon_7646ea7d1072.bc7
+IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_54dd8916.elf
-Size: 442848
-SHA256: 54dd89164c67da79e0eb114b378201acd6e264d8bd130b7af69d07d32295c4fa
+Filename: apps/mvfg/mvfg_0.1_3055b56c.elf
+Size: 443664
+SHA256: 3055b56c4d4ea68a520e5bb62167be868713e1cde1f504bd0f7839e21d0bd53d
 
 Package: phoned
-Version: 0.1
-Date: 2026-12-09
+Version: 0.2.0
+Date: 2026-12-11
 Name: FruitBasket system
-Description: Runs FruitBasket and your phone apps in the game. Updates when the game is closed
+Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Kind: host
-Restart: recommended
+Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.1_02cf522f.elf
-Size: 1150024
-SHA256: 02cf522faf9727372980a7b06de11b6590a4524ff24c5fddd94eb50739ad1f2e
+Filename: apps/phoned/phoned_0.2.0_83064867.elf
+Size: 1201952
+SHA256: 83064867f5fdc11c2b31ba3ebb3abef671caa46bdaf54b8dd6b6c7e96fc7b370
 
 Package: ps5_mvfg
 Version: test32
@@ -81,4 +83,5 @@ Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
 Size: 20371328
 SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
+Update: takeover
 
