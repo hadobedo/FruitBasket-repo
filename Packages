@@ -31,7 +31,7 @@ Kind: payload
 Start: game
 Stop: clean
 Running: udp 9118
-Homepage: https://github.com/hadobedo/FruityFish
+Homepage: https://github.com/hadobedo/FruityMusic
 Filename: apps/fruityfish_radio/fruityfish_radio_0.2_c0cfdfb3.elf
 Size: 929736
 SHA256: c0cfdfb33985e5f111c571e85729c988bef15c17553f99d69c2ff4a47c06b3ee
