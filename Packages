@@ -26,7 +26,7 @@ Package: fruityfish_radio
 Version: 0.2
 Date: 2026-12-11
 Name: FruityMusic radio
-Description: Plays your Jellyfin, Plex or local music on the car radio
+Description: Plays your Jellyfin, Plex or local music on the GTA VI radio
 Kind: payload
 Start: game
 Stop: clean
