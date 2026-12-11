@@ -1,13 +1,13 @@
 Package: fruitbasket
-Version: 0.2.0
+Version: 0.2.1
 Date: 2026-12-11
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.2.0_31ab399d.elf
-Size: 873904
-SHA256: 31ab399d65dcc7e683034be666969e98c512afcc505d233842794c80e843536b
+Filename: apps/fruitbasket/fruitbasket_0.2.1_4575d52a.elf
+Size: 873976
+SHA256: 4575d52a6cb5b9a2565b84bba9ed03aaccce332f28d2ddc04b04f31715e9fc89
 
 Package: fruityfish
 Version: 0.2
@@ -35,15 +35,16 @@ Homepage: https://github.com/hadobedo/FruityMusic
 Filename: apps/fruityfish_radio/fruityfish_radio_0.2_c0cfdfb3.elf
 Size: 929736
 SHA256: c0cfdfb33985e5f111c571e85729c988bef15c17553f99d69c2ff4a47c06b3ee
+Update: live
 
 Package: hello
 Version: 0.1
 Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
-Filename: apps/hello/hello_0.1_58cbaee4.elf
+Filename: apps/hello/hello_0.1_b51fa659.elf
 Size: 261632
-SHA256: 58cbaee4a875cd3e236d3587a9152152434154c21764fb844f093966861bcc27
+SHA256: b51fa659e1dea2a359e6438a600ed6fc56e611ade3dc0f644859a0172c31d1a8
 
 Package: mvfg
 Version: 0.1
@@ -54,9 +55,9 @@ Changes: First release
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_3055b56c.elf
+Filename: apps/mvfg/mvfg_0.1_e2653a49.elf
 Size: 443664
-SHA256: 3055b56c4d4ea68a520e5bb62167be868713e1cde1f504bd0f7839e21d0bd53d
+SHA256: e2653a49e906630774ff960b0a88b2be6c88f08e75d95fc703d81d8497963477
 
 Package: pedswap
 Version: 0.1
@@ -68,16 +69,16 @@ Size: 466016
 SHA256: 66de15083f5c1e5253e571528c762b57334721ee915b3f5a94847054ee8307c6
 
 Package: phoned
-Version: 0.2.0
+Version: 0.2.1
 Date: 2026-12-11
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Kind: host
-Restart: required
+Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.0_83064867.elf
-Size: 1201952
-SHA256: 83064867f5fdc11c2b31ba3ebb3abef671caa46bdaf54b8dd6b6c7e96fc7b370
+Filename: apps/phoned/phoned_0.2.1_8de29a53.elf
+Size: 1202096
+SHA256: 8de29a539e99e49b690c454da31fb4e5cd53c727f7ba4c752df473c9bce999e1
 
 Package: ps5_mvfg
 Version: test32
