@@ -5,9 +5,9 @@ Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.2.2_3add69fd.elf
+Filename: apps/fruitbasket/fruitbasket_0.2.2_94c95eaa.elf
 Size: 873904
-SHA256: 3add69fd598034fb0b7d0498174130a72ef05606708ecde3baeedd26f6654d78
+SHA256: 94c95eaad12c2037c89fa42e522c725642081804ecc3207c46bba4a529c7c7a6
 
 Package: fruityfish
 Version: 0.2.1
@@ -61,13 +61,16 @@ Size: 443664
 SHA256: 8a3679ededbcaa7b49d984486216d0ffc721f7114bc348d2d7621a82f4f016da
 
 Package: pedswap
-Version: 0.1
+Version: 0.1.1
 Date: 2026-12-11
 Name: PedSwitcher
 Description: Play as another ped, or wear their look and stay yourself
-Filename: apps/pedswap/pedswap_0.1_66de1508.elf
+Changes: Its own icon in Get Apps and Installed
+Icon: apps/pedswap/icon_ced51f150ef8.bc7
+IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
+Filename: apps/pedswap/pedswap_0.1.1_d5033f49.elf
 Size: 466016
-SHA256: 66de15083f5c1e5253e571528c762b57334721ee915b3f5a94847054ee8307c6
+SHA256: d5033f49d23bf427ef5f844c2ae0f0d397555c7f3b33044c2cbc8f6f38c7a47a
 
 Package: phoned
 Version: 0.2.2
@@ -77,9 +80,9 @@ Description: Runs FruitBasket and your phone apps in the game. Updates while the
 Kind: host
 Restart: recommended
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.2_17bfa722.elf
+Filename: apps/phoned/phoned_0.2.2_923185ef.elf
 Size: 1202456
-SHA256: 17bfa72299a7660ddd33a6bfee6e3e049d1116ce68bbe176bceecb97d3659fb1
+SHA256: 923185ef595f9e6ad00a1ecbaff4d84f20ed685c25df4ab390166065adb143c4
 
 Package: ps5_mvfg
 Version: test32
