@@ -58,6 +58,15 @@ Filename: apps/mvfg/mvfg_0.1_3055b56c.elf
 Size: 443664
 SHA256: 3055b56c4d4ea68a520e5bb62167be868713e1cde1f504bd0f7839e21d0bd53d
 
+Package: pedswap
+Version: 0.1
+Date: 2026-12-11
+Name: PedSwitcher
+Description: Play as another ped, or wear their look and stay yourself
+Filename: apps/pedswap/pedswap_0.1_66de1508.elf
+Size: 466016
+SHA256: 66de15083f5c1e5253e571528c762b57334721ee915b3f5a94847054ee8307c6
+
 Package: phoned
 Version: 0.2.0
 Date: 2026-12-11
