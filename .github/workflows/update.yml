@@ -1,0 +1,38 @@
+# Adds the latest GitHub release of each app in FruitBasket's repo/mirrors.json (FruityMusic, ps5-mvfg, ...) to this
+# repo: hourly, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
+# come from `make repo` in FruitBasket, which keeps the rest.
+name: update
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [release]
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: hadobedo/FruitBasket
+          path: .fruitbasket
+          sparse-checkout: |
+            sdk/tools/repo.py
+            repo/mirrors.json
+          sparse-checkout-cone-mode: false
+      - name: Latest releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .fruitbasket/sdk/tools/repo.py . --mirrors .fruitbasket/repo/mirrors.json
+      - name: Publish
+        run: |
+          git add -A -- Packages Release apps
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "Latest releases: $(git diff --cached --name-only -- 'apps/*.elf' | xargs -rn1 basename | tr '\n' ' ')"
+          git push
