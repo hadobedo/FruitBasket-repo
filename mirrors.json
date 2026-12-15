@@ -4,5 +4,7 @@
  {"slug": "fruityfish_radio", "github": "hadobedo/FruityMusic", "install": "install-fruitymusic.elf", "author": "Nicks_Works"},
  {"slug": "pedswap", "github": "hadobedo/PedSwitcher", "install": "install-pedswap.elf", "author": "Nicks_Works"},
  {"slug": "gullybird", "github": "hadobedo/GullyBird", "install": "install-gullybird.elf", "author": "Nicks_Works"},
- {"slug": "digamma", "github": "Bentley734/Digamma", "install": "install-digamma.elf", "author": "Bentley734"}
+ {"slug": "digamma", "github": "Bentley734/Digamma", "install": "install-digamma.elf", "author": "Bentley734"},
+ {"slug": "sixify", "github": "Bentley734/Sixify", "install": "install-sixify.elf", "author": "Bentley734"},
+ {"slug": "plexvideo", "github": "Bentley734/Netsix", "install": "install-netsix.elf", "author": "Bentley734"}
 ]
