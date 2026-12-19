@@ -43,7 +43,7 @@ SHA256: 1bbfcffb5b7bc0ac81c967dcc94fb345e7011b895d9ba5c934ff46b08c1a2cd6
 Readme: apps/fruitbasket/README_1edb41d9.md
 
 Package: fruityfish
-Version: 0.5.0
+Version: 0.5.1
 Date: 2026-12-19
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
@@ -57,22 +57,23 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Separate volume control & output settings for on foot and in vehicles
  - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - Internet radio! Library > Internet radio plays real stations from Radio Browser on FruityMusic's spot on the wheel. Browse Popular, Genres and Countries, search with the keyboard and keep favourites, which Previous and Next step through. The station's song and logo show on the wheel and in Now Playing (#1, thanks rigid94)
- - Fixed the game crashing when you turn a car's radio to FruityMusic's station, or get in a car that's playing it (FruitBasket#15, thanks rigid94)
- - Fixed choppy music in cars (thanks rigid94)
- - About is now at the top left, with everyone who helped make FruityMusic
- - Built on FruitBasket 0.3.4
+Changes: - Fixed HD Haptics feeling a bit late, mostly on internet radio
+ - Music should now better line up with the haptics
+ - New Haptics timing setting, if the haptics still feel early or late to you
+ - Simpler Settings
+ - Now Playing starts on Play/Pause, and you can get to Settings with the D-pad again
+ - Built on FruitBasket 0.3.5
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.5.0_a675d6be.elf
-Size: 1534744
-SHA256: a675d6be9d769f69b4cd58794915d7e648338157e709e4badc7f40d9fd63c8c7
+Filename: apps/fruityfish/fruityfish_0.5.1_20b36533.elf
+Size: 1534768
+SHA256: 20b365330c89f0c0d12a9cf00199f9e0cb95a30dfc7d84d764b683548a95523e
 Readme: apps/fruityfish/README_2bfcd6a1.md
 
 Package: fruityfish_radio
-Version: 0.4.0
+Version: 0.4.1
 Date: 2026-12-19
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
@@ -86,11 +87,12 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Separate volume control & output settings for on foot and in vehicles
  - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - Internet radio! Library > Internet radio plays real stations from Radio Browser on FruityMusic's spot on the wheel. Browse Popular, Genres and Countries, search with the keyboard and keep favourites, which Previous and Next step through. The station's song and logo show on the wheel and in Now Playing (#1, thanks rigid94)
- - Fixed the game crashing when you turn a car's radio to FruityMusic's station, or get in a car that's playing it (FruitBasket#15, thanks rigid94)
- - Fixed choppy music in cars (thanks rigid94)
- - About is now at the top left, with everyone who helped make FruityMusic
- - Built on FruitBasket 0.3.4
+Changes: - Fixed HD Haptics feeling a bit late, mostly on internet radio
+ - Music should now better line up with the haptics
+ - New Haptics timing setting, if the haptics still feel early or late to you
+ - Simpler Settings
+ - Now Playing starts on Play/Pause, and you can get to Settings with the D-pad again
+ - Built on FruitBasket 0.3.5
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -98,9 +100,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.4.0_ddd5414e.elf
-Size: 3463808
-SHA256: ddd5414e0c25ada7bc4a630fc75f98ec2b998c6b2ff3ed37598aaaec5af6efe0
+Filename: apps/fruityfish_radio/fruityfish_radio_0.4.1_65b9f045.elf
+Size: 3464808
+SHA256: 65b9f045417c6f5c4aae9afab93581a72754c867290aae94c1bd8a1330e9d6e7
 Readme: apps/fruityfish_radio/README_2bfcd6a1.md
 
 Package: gullybird
