@@ -56,6 +56,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `pedswap` | [PedSwitcher](https://github.com/hadobedo/PedSwitcher) | GPL-3.0 |
 | `gullybird` | [Gully Bird](https://github.com/hadobedo/GullyBird) | GPL-3.0 |
 | `digamma` | [Digamma](https://github.com/Bentley734/Digamma) by Bentley734 | GPL-3.0 |
+| `fruitdoom` | [FruitDoom](https://github.com/rigid94/FruitDoom) by rigid94, with [Freedoom: Phase 1](https://freedoom.github.io/) | GPL-3.0; Freedoom BSD-3-Clause |
 | `ps5_mvfg` | [ps5-mvfg (fork)](https://github.com/hadobedo/ps5-mvfg) (`ps5_mvfg_testNN.elf` = tag `base-ps5-testNN`), from Sword_PDF's [ps5-mvfg](https://github.com/mastersword64/ps5-mvfg) | GPL-3.0 |
 
 ## License
