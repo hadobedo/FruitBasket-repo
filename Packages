@@ -26,8 +26,24 @@ Size: 10762584
 SHA256: 9ead7c81a33737f7b55ef7d83fa2b4bebd7efc75b04e601c1208e9b2e223514a
 Readme: apps/digamma/README_b0483859.md
 
+Package: fgng
+Version: 1.0.0
+Date: 2026-12-19
+Name: FGNG
+Description: FGNG's frame generation settings on the phone
+Changes: First release, for FGNG 1.0
+Author: Nicks_Works
+Icon: apps/fgng/icon_7646ea7d1072.bc7
+IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
+Depends: ps5_fgng
+Replaces: mvfg
+Host: 0.3.6
+Filename: apps/fgng/fgng_1.0.0_a0169105.elf
+Size: 1008384
+SHA256: a016910588e9288da4f90767a12abe116c848cc17e75bf6eacd6ab74e0446acc
+
 Package: fruitbasket
-Version: 0.3.5
+Version: 0.3.6
 Date: 2026-12-19
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
@@ -37,9 +53,10 @@ Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.3.5_1bbfcffb.elf
-Size: 1110992
-SHA256: 1bbfcffb5b7bc0ac81c967dcc94fb345e7011b895d9ba5c934ff46b08c1a2cd6
+Host: 0.2.0
+Filename: apps/fruitbasket/fruitbasket_0.3.6_b1383841.elf
+Size: 1111160
+SHA256: b1383841821a2e789eb82be7ef070569ead8c97a7b6a514a3141eaae335f7836
 Readme: apps/fruitbasket/README_1edb41d9.md
 
 Package: fruityfish
@@ -136,20 +153,6 @@ Size: 10185864
 SHA256: 22767bc8d5ee0c1e323e53511342b68e65979037f9cd04d5bfbd86a8484b1e5a
 Readme: apps/hello/README_588cde82.md
 
-Package: mvfg
-Version: 0.1.1
-Date: 2026-12-15
-Name: ps5-mvfg (fork)
-Description: ps5-mvfg's frame generation menu on the phone
-Changes: Closes when you leave it, so it no longer takes up an app slot (needs FruitBasket 0.3.0). Open it again from Installed > Start. Frame generation keeps running either way
-Author: Nicks_Works
-Icon: apps/mvfg/icon_7646ea7d1072.bc7
-IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
-Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1.1_1955b61d.elf
-Size: 482960
-SHA256: 1955b61d92c19a5376ec59619196e5e6a6eea2e9076bc8ab00ee5fd122bee918
-
 Package: pedswap
 Version: 0.1.6
 Date: 2026-12-14
@@ -172,7 +175,7 @@ SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
 Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
-Version: 0.3.5
+Version: 0.3.6
 Date: 2026-12-19
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
@@ -180,34 +183,36 @@ Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.3.5_4e495c41.elf
-Size: 2082912
-SHA256: 4e495c4160338a4360efd739cb52ff03f95a36142ed096c252068cd9d006c097
+Filename: apps/phoned/phoned_0.3.6_0b6a6a24.elf
+Size: 2083024
+SHA256: 0b6a6a24d3fab723e3d311d6138dab32cef0667c33ce4dc4b4c10c18421db6e3
 
-Package: ps5_mvfg
-Version: test32
-Date: 2026-12-09
-Name: ps5-mvfg (fork) payload
-Description: Frame generation for GTA VI (MVFG). Starts with FruitBasket, before the game
-Changes: Frame generation for PPSA38500 01.002.001, built on the current Swordpdf/ps5-mvfg main (13e23e1, V0.10 TEST 5Y) with my open PRs (Swordpdf/ps5-mvfg#40, #148), Andrea17982's Swordpdf/ps5-mvfg#236, ziernaht's Swordpdf/ps5-mvfg#242 and #243, and the phone menu mirror for FruitBasket (coming soon) on top.
- One file, send it once per boot. ps5-fg-auto.elf is the auto-launcher: send it once after jailbreaking (or autoload it) and frame generation arms at every game launch. If an older auto-launcher is running, this one replaces it. Don't run two ps5-fg builds at once (for example an older one installed as a FruitBasket boot app, coming soon): only one should be armed.
+Package: ps5_fgng
+Version: 1.0.0
+Date: 2026-12-19
+Name: FGNG payload
+Description: Frame generation for GTA VI (FrameGen NextGeneration). Starts with FruitBasket, before the game
+Changes: FGNG is the next generation of ps5-mvfg: written again from an empty tree by bsk193 and Sword, for less memory and a smaller file. MOTION and FSR3 as before, settings in the game's own Settings menu (FGNG Settings) and on a web page for your phone, and a second build with Lossless Scaling's LSFG 4.0.
+ Asset · Console · What it does
+ ps5-fg-ng-1.0.0.elf · PS5 and PS5 Pro · Recommended. FGNG with MOTION and FSR3. Send it once; every start of the game gets it until the console restarts.
+ ps5-fg-ng-1.0.0-lsfg4.elf · PS5 and PS5 Pro · The same, with Lossless Scaling's LSFG 4.0 in MOTION's place once its pack is on the console (4K output only). Without the pack it is the file above.
+ fgng-lsfg4-kit-2.tar.xz · a Windows PC with WSL · Makes the LSFG 4 pack from your own copy of Lossless Scaling. Holds no part of Lossless Scaling.
  ...
+Author: Swordpdf
 Kind: payload
 Start: boot
-Running: name auto-ps5-mvfg.elf; lock /data/ps5-fg/state/auto.pid
-Homepage: https://github.com/hadobedo/ps5-mvfg
-Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
-Size: 20371328
-SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
+Running: name ps5-fg-ng.elf; lock /data/ps5-fg-ng/state/loader.pid; stop /data/ps5-fg-ng/stop
 Update: takeover
-Author: Sword_PDF & Nicks_Works
-Depiction: Frame generation injected into a PS5 game on a jailbroken PS5 Pro: 40 -> 120 fps with its own motion-vector frame generation (the game's motion vectors and depth, like FSR 3 / DLSS frame generation), and 30 -> 60 with Lossless Scaling's frame generation. Research code.
+Homepage: https://github.com/Swordpdf/ps5-fgng
+Replaces: ps5_mvfg
+Filename: apps/ps5_fgng/ps5_fgng_1.0.0_9b79acc5.elf
+Size: 1518800
+SHA256: 9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156
+Depiction: Frame generation for a PS5 game, on a jailbroken PS5 or PS5 Pro. 40 → 120 or 60 → 120 on a 120 Hz screen, 30 → 60 on a 60 Hz one. Set it from the game's own menu, or from your phone.
  .
- The 120 builds use the motion-vector generator by default, in SDR and HDR (before v0.5 SDR started on Lossless Scaling's LSFG unless /data/ps5-fg-mvfg existed). The in-game menu's Generator row switches live between MOTION, LSFG (/data/ps5-fg-lsfg), FSR3 (/data/ps5-fg-fsr3, AMD FidelityFX FSR 3.1 Optical Flow + Frame Interpolation — see docs/fsr3.md). (HYBRID, FSR3's frame with LSFG's HUD pixels, is gone: the exact UI masks keep the HUD of every generator; an old /data/ps5-fg-hybrid runs as FSR3.)
- .
- ...
-Readme: apps/ps5_mvfg/README_0a0d0f53.md
+ Download · Getting started · LSFG 4.0 · Reference
+Readme: apps/ps5_fgng/README_7a16bc96.md
 
 Package: t3reader
 Version: 0.1.1
