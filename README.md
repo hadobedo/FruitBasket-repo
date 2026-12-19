@@ -57,6 +57,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `gullybird` | [Gully Bird](https://github.com/hadobedo/GullyBird) | GPL-3.0 |
 | `digamma` | [Digamma](https://github.com/Bentley734/Digamma) by Bentley734 | GPL-3.0 |
 | `ps5_mvfg` | [ps5-mvfg (fork)](https://github.com/hadobedo/ps5-mvfg) (`ps5_mvfg_testNN.elf` = tag `base-ps5-testNN`), from Sword_PDF's [ps5-mvfg](https://github.com/mastersword64/ps5-mvfg) | GPL-3.0 |
+| `puffco` | [Vice City Vapor](https://github.com/bennyshoes420/vice-city-vapor) by bennyshoes420 | GPL-3.0 |
 
 ## License
 
