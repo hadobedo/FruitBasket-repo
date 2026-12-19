@@ -10,7 +10,7 @@ Install, update and remove apps and payloads from the phone. Needs a jailbroken 
 
 Browse apps in the Apps tab. Updates, FruitBasket's own included, show up in Installed.
 
-You can install more than 8 apps! Up to 8 run at once, including FruitBasket. If an app says Waiting, go to Installed, pick a running app and press Stop. Its icon disappears but its settings stay. To bring it back, pick it in Installed and press Start.
+You can install more than 8 apps! Up to 8 run at once, including FruitBasket. If an app says Waiting, go to Installed, pick a running app and press Stop. Its settings stay, and its icon stays on the home screen while there's room for it: opening it there starts it again, as Start in Installed does.
 
 Using LeonidaLoader? If GTA VI won't start again after you close it, that comes from LeonidaLoader and ps5debug, not FruitBasket. Restarting the console clears it.
 
@@ -46,7 +46,7 @@ That's it: the store page's description comes from your README, What's New from 
 - saurik's Cydia, the inspiration
 - Sword_PDF for ps5-mvfg
 - Bentley734 for fixes (#1, #2, #4), live pages with DualSense input (#9), and Digamma in the store plus the idea for keeping Circle in apps (#11), and the LeonidaLoader fix (#10)
-- rigid94 for the save-load crash fix (#14) and the home icon hang fix (#13)
+- rigid94 for the save-load crash fix (#14), the home icon hang fix (#13), stopped apps keeping their icons (#18), toast popups at the TV (#16), the car-radio crash fix (#19) and the logo flash fix (#17)
 - Simple Icons (CC0), PS5 payload SDK
 - The SDK uses React Native, Hermes, Yoga and Mbed TLS
 - Made by Nick's Works (me!)
