@@ -60,7 +60,7 @@ SHA256: b1383841821a2e789eb82be7ef070569ead8c97a7b6a514a3141eaae335f7836
 Readme: apps/fruitbasket/README_1edb41d9.md
 
 Package: fruityfish
-Version: 0.5.1
+Version: 0.5.2
 Date: 2026-12-19
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
@@ -74,23 +74,22 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Separate volume control & output settings for on foot and in vehicles
  - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - Fixed HD Haptics feeling a bit late, mostly on internet radio
- - Music should now better line up with the haptics
- - New Haptics timing setting, if the haptics still feel early or late to you
- - Simpler Settings
- - Now Playing starts on Play/Pause, and you can get to Settings with the D-pad again
- - Built on FruitBasket 0.3.5
+Changes: - Haptics timing, haptics sync and the controller speaker's delay now change right away, mid-song
+ - Fixed Haptics timing working backwards: higher numbers now make the haptics come earlier, and the controller speaker stays in time with the TV. If you changed it in 0.5.1, check it again. Update FruityMusic radio to 0.4.2 as well
+ - After you pick a tab, Left and Right keep moving between tabs until you go up or down
+ - Built on FruitBasket 0.3.6
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.5.1_20b36533.elf
-Size: 1534768
-SHA256: 20b365330c89f0c0d12a9cf00199f9e0cb95a30dfc7d84d764b683548a95523e
+Host: 0.2.0
+Filename: apps/fruityfish/fruityfish_0.5.2_f32a81ca.elf
+Size: 1517720
+SHA256: f32a81cab1cf5246a1ee6b5516a592a1b2728a42a4184f40dfa230f7578e46b7
 Readme: apps/fruityfish/README_2bfcd6a1.md
 
 Package: fruityfish_radio
-Version: 0.4.1
+Version: 0.4.2
 Date: 2026-12-19
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
@@ -104,12 +103,10 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Separate volume control & output settings for on foot and in vehicles
  - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - Fixed HD Haptics feeling a bit late, mostly on internet radio
- - Music should now better line up with the haptics
- - New Haptics timing setting, if the haptics still feel early or late to you
- - Simpler Settings
- - Now Playing starts on Play/Pause, and you can get to Settings with the D-pad again
- - Built on FruitBasket 0.3.5
+Changes: - Haptics timing, haptics sync and the controller speaker's delay now change right away, mid-song
+ - Fixed Haptics timing working backwards: higher numbers now make the haptics come earlier, and the controller speaker stays in time with the TV. If you changed it in 0.5.1, check it again. Update FruityMusic radio to 0.4.2 as well
+ - After you pick a tab, Left and Right keep moving between tabs until you go up or down
+ - Built on FruitBasket 0.3.6
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -117,9 +114,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.4.1_65b9f045.elf
-Size: 3464808
-SHA256: 65b9f045417c6f5c4aae9afab93581a72754c867290aae94c1bd8a1330e9d6e7
+Filename: apps/fruityfish_radio/fruityfish_radio_0.4.2_bae6dc30.elf
+Size: 3499352
+SHA256: bae6dc309aa21b593cb566f1a5ddce2c9be05f990f9bc142f88811eb5d361dbc
 Readme: apps/fruityfish_radio/README_2bfcd6a1.md
 
 Package: gullybird
