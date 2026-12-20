@@ -66,9 +66,9 @@ IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_fgng
 Replaces: mvfg
 Host: 0.3.6
-Filename: apps/fgng/fgng_1.0.0_a0169105.elf
-Size: 1008384
-SHA256: a016910588e9288da4f90767a12abe116c848cc17e75bf6eacd6ab74e0446acc
+Filename: apps/fgng/fgng_1.0.0_de12179a.elf
+Size: 1008960
+SHA256: de12179aff0dd335892ce9d128479fef0489067cf240e46a05a8a8d42c0c075d
 
 Package: freebies
 Version: 0.1.2
@@ -99,8 +99,8 @@ SHA256: 30bced638208e4f12d9a9d2e17e70d4b2cf72d4cc5baf6e5b93c5dc4da864a28
 Readme: apps/freebies/README_94900e0c.md
 
 Package: fruitbasket
-Version: 0.3.6
-Date: 2026-12-19
+Version: 0.3.7
+Date: 2026-12-20
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on your in-game phone.
@@ -110,10 +110,10 @@ Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
 Host: 0.2.0
-Filename: apps/fruitbasket/fruitbasket_0.3.6_b1383841.elf
-Size: 1111160
-SHA256: b1383841821a2e789eb82be7ef070569ead8c97a7b6a514a3141eaae335f7836
-Readme: apps/fruitbasket/README_1edb41d9.md
+Filename: apps/fruitbasket/fruitbasket_0.3.7_e559de6e.elf
+Size: 1111744
+SHA256: e559de6e641df830596c42c780770e554faea21bf2bc4f5b62d645e101383495
+Readme: apps/fruitbasket/README_df1d689a.md
 
 Package: fruitchess
 Version: 0.2.2
@@ -429,17 +429,17 @@ SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
 Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
-Version: 0.3.6
-Date: 2026-12-19
+Version: 0.3.7
+Date: 2026-12-20
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.3.6_0b6a6a24.elf
-Size: 2083024
-SHA256: 0b6a6a24d3fab723e3d311d6138dab32cef0667c33ce4dc4b4c10c18421db6e3
+Filename: apps/phoned/phoned_0.3.7_5b20772b.elf
+Size: 2132536
+SHA256: 5b20772b5d0bc499b63516ccb3e064d827b4c5b152226edbc28e7bb2d9f1098c
 
 Package: plexvideo
 Version: 0.2.3
