@@ -159,7 +159,7 @@ Package: fruitdabs
 Version: 2.1.3
 Date: 2026-12-19
 Name: FruitDabs
-Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
+Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth. Don't install it alongside Vice City Vapor
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
  .
  2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
@@ -488,6 +488,28 @@ Depiction: Frame generation for a PS5 game, on a jailbroken PS5 or PS5 Pro. 40 �
  .
  Download · Getting started · LSFG 4.0 · Reference
 Readme: apps/ps5_fgng/README_7a16bc96.md
+
+Package: puffco
+Version: 1.0.3
+Date: 2026-12-20
+Name: Vice City Vapor
+Description: Control a Puffco Peak Pro over the PS5's own Bluetooth. Don't install it alongside FruitDabs
+Depiction: Pair your Peak Pro once, then use the in-game phone like the Puffco app. Home shows your Peak Pro lit in the heat profile's colour, with your profile, battery, bowl temperature and total dabs. Press Start and it turns into an animated heat screen: an arc that grows as the chamber heats, smoke pouring off it, a countdown while the cycle runs, and DONE at the end. Edit your four profiles (temperature, duration, vapor control, colour on a colour wheel), set the lantern's colour and animation, brightness and stealth mode, and see your dabs a day. Reconnects by itself after the first pairing, and stays connected until you disconnect.
+ .
+ What's new: CHANGELOG.md
+Changes: Vice City Vapor is now a FruitBasket app.
+ - Install it from the FruitBasket store on the phone, or send install-vice-city-vapor.elf while FruitBasket 0.3.1+ runs.
+ - The all-in-one ELF is retired: it clashed with FruitBasket updates. Take it out of your payload loader.
+ - Profiles load reliably instead of staying on "Reading...".
+ - Extra Pair presses no longer break a fresh connection, and Pair new Puffco waits for pairing mode.
+ - Keep the Puffco close to the PS5 and your phone's Bluetooth off.
+Author: bennyshoes420
+Icon: apps/puffco/icon_7343f00ba1bf.bc7
+IconSHA256: 7343f00ba1bfca5c4209622ded45bebc546fc93f7f5d9513589caf4b40e6826a
+Filename: apps/puffco/puffco_1.0.3_ef16f74a.elf
+Size: 1196672
+SHA256: ef16f74a8e2c0be590980cfc88f0a2cda6accb2a764b83da5fc8ce5935ced955
+Readme: apps/puffco/README_484ec755.md
 
 Package: sixify
 Version: 0.1.3
