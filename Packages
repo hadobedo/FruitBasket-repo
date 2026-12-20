@@ -549,25 +549,24 @@ SHA256: 835a4e98b9b1b3d9a97bda9ad480e4c03c1f4cd582736d2775e304887ef2253c
 Readme: apps/t3reader/README_fba7a4ca.md
 
 Package: ufoairsupport
-Version: 1.0.2
+Version: 1.0.3
 Date: 2026-12-20
 Name: UFO 空援
 Description: 仅限室外：一键呼叫 UFO 空中支援，真体积红光束、天雷与反重力清除追捕警车、直升机与敌对目标
 Depiction: Open UFO 空援 on your in-game iFruit phone outdoors and press Cross to call a private UFO overhead. Pick from 5 effect styles — native volumetric red lasers, lightning, anti-gravity lift, double purge, or Story Beam — to clear pursuing police vehicles, helicopters, and hostile NPCs while protecting the player, partner, personal vehicles, and mission entities (12 m vehicle / 4 m foot safety radius).
  .
- 露天室外打开手机「UFO 空援」，按 × 呼叫飞碟；支持 5 种特效模式（原生体积激光、天雷、反重力、双满贯、剧情光束）与白天自动阴天，清除周边追捕警车、直升机与敌对目标，始终保护主角、同伴、个人座驾与任务目标（车辆 12 米 / 徒步 4 米安全距离）。
-Changes: 适用于 PS5 版 GTA VI (PPSA38500 v01.002.001)，基于 FruitBasket SDK v0.3.3 (GPL-3.0)。
- - 修复「行动设置」数值不显示：锁定半径 与 齐射波次 改由 PhoneExt2 静态标签绑定（INT_RANGE_PACK），在 PS5 实机稳定显示并完整保留左右/× 快捷切换与自动保存。
- - 精简设置页布局：将冗余提示语与底部 SDK 署名归口至项目 README.md，放宽设置行距，页面排版更清爽。
- - 零冲突保留：仅改动手机界面层，未修改底层 ufo_core.c / ufo_natives.c / ufo_vmthunk.S，仍为 0 个 eboot.bin Hook。
- - 前置要求：需先在启动 GTA VI 前运行 FruitBasket v0.3.3。
- - 将下方 install-ufoairsupport.elf 发送至 PS5 ELF 加载端口（9021）即可完成安装或覆盖升级（已上架商店后也可直接在 FruitBasket 商店内一键安装/更新）。
- - install-ufoairsupport.elf: 4c8e6e4a58c6a6bdb75da7e27b72459a2f940312d4b4d67eded2c5b8fc2ab215
+ 露天室外打开手机「UFO 空援」，按 × 呼叫飞碟；支持 5 种特效模式（原生体积激光、天雷、反重力、双满贯、剧情光束）与白天自动阴天薄雾，清除周边追捕警车、直升机与敌对目标，始终保护主角、同伴、个人座驾与任务目标（车辆 12 米 / 徒步 4 米安全距离）。
+Changes: - 必须先安装并运行 FruitBasket v0.3.3（在启动 GTA VI 之前运行），再发送本发行版的 install-ufoairsupport.elf 到 PS5（端口 9021），即可自动安装或覆盖升级至 v1.0.3（无需卸载旧版）。
+ - Requires FruitBasket v0.3.3 running BEFORE launching GTA VI, then send install-ufoairsupport.elf to your PS5 (9021) once to install or upgrade in place.
+ - 彻底解决暴雨/高湿天气飞碟灭灯问题：切换至官方无湿度同步位模型 prop_am_light_ufo_01a（0xB724BA3B / 0x0FE0916FD0A26A71），保留完整 57 盏船腹灯与 200 m 蓝色下照基础灯组（0/57 湿度同步位），雨天与白天均保持明亮。
+ - 干爽暗厚云 + 低压轻雾白天氛围（06:00–19:59）：改用原生 AM_Overcast（0x5EBC0DF0，干爽厚云）叠加 W_MOD_atmos_midLowPressure（0x995B6359，强吸光暗云 + 轻雾，零降雨、零狂风飞屑），离场后 3 秒内平滑恢复原天气与原强度；夜晚（20:00–05:59）完全不改动天气。
+ - 天气与共享时间循环槽防抢占加固：新增 5 个可选时间循环原生入口（共 122 项入口，含 30 项可选），所有写入前先核验持有、目标与冻结状态，遇任务或第三方修改器接管立即让路、绝不误覆写，并修复连续呼叫读回失败边角状态。
+ ...
 Author: bemfavivaEC807E52
 Icon: apps/ufoairsupport/icon_413ae692a277.bc7
 IconSHA256: 413ae692a277daa086b1f720b383801c6cc53eab07f32835ea3322d3d371829d
-Filename: apps/ufoairsupport/ufoairsupport_1.0.2_eca80b04.elf
-Size: 438288
-SHA256: eca80b048eca6bd8dd6087110d485cb8ba799730ae8bebc78a43779b04b9e306
-Readme: apps/ufoairsupport/README_6386c257.md
+Filename: apps/ufoairsupport/ufoairsupport_1.0.3_d84ffc8b.elf
+Size: 438472
+SHA256: d84ffc8b5f2506d99f315d91fd5d932a62695cde439473fbba5373f1b2d9ae74
+Readme: apps/ufoairsupport/README_3163fb0f.md
 
