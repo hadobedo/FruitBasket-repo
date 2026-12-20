@@ -1,5 +1,5 @@
 [
- {"slug": "ps5_fgng", "name": "FGNG payload", "github": "Swordpdf/ps5-fgng", "asset": "ps5-fg-ng-{version}.elf", "description": "Frame generation for GTA VI (FrameGen NextGeneration). Starts with FruitBasket, before the game", "start": "boot", "stop": "kill", "running": "name ps5-fg-ng.elf; lock /data/ps5-fg-ng/state/loader.pid; stop /data/ps5-fg-ng/stop", "update": "takeover", "author": "Swordpdf", "replaces": ["ps5_mvfg"]},
+ {"slug": "ps5_fgng", "name": "FGNG payload", "github": "Swordpdf/ps5-fgng", "asset": "ps5-fg-ng-{version}.elf", "description": "Frame generation for GTA VI (FrameGen NextGeneration). Starts with FruitBasket, before the game", "start": "boot", "stop": "kill", "running": "name ps5-fg-ng.elf; lock /data/ps5-fg-ng/state/loader.pid; stop /data/ps5-fg-ng/stop", "update": "takeover", "tag": "v1.0.0", "author": "Swordpdf", "replaces": ["ps5_mvfg"]},
  {"slug": "fruityfish", "github": "hadobedo/FruityMusic", "install": "install-fruitymusic.elf", "author": "Nicks_Works"},
  {"slug": "fruityfish_radio", "github": "hadobedo/FruityMusic", "install": "install-fruitymusic.elf", "author": "Nicks_Works"},
  {"slug": "pedswap", "github": "hadobedo/PedSwitcher", "install": "install-pedswap.elf", "author": "Nicks_Works"},
