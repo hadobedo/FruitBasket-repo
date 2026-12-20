@@ -317,8 +317,8 @@ SHA256: 41d0a5a55a083d857c4c333d56cf2c12d32506605845011e7b253f6f5bb22dcd
 Readme: apps/fruitweather/README_2c4f76ba.md
 
 Package: fruityfish
-Version: 0.5.2
-Date: 2026-12-19
+Version: 0.5.3
+Date: 2026-12-20
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -331,23 +331,21 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Separate volume control & output settings for on foot and in vehicles
  - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - Haptics timing, haptics sync and the controller speaker's delay now change right away, mid-song
- - Fixed Haptics timing working backwards: higher numbers now make the haptics come earlier, and the controller speaker stays in time with the TV. If you changed it in 0.5.1, check it again. Update FruityMusic radio to 0.4.2 as well
- - After you pick a tab, Left and Right keep moving between tabs until you go up or down
- - Built on FruitBasket 0.3.6
+Changes: - Song and station names with emoji no longer show boxes! On the phone and the car radio. A song or station with no cover art gets its emoji as the cover instead. Update FruityMusic radio to 0.4.3 as well
+ - Built on FruitBasket 0.3.7
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
 Host: 0.2.0
-Filename: apps/fruityfish/fruityfish_0.5.2_f32a81ca.elf
-Size: 1517720
-SHA256: f32a81cab1cf5246a1ee6b5516a592a1b2728a42a4184f40dfa230f7578e46b7
+Filename: apps/fruityfish/fruityfish_0.5.3_78cd9616.elf
+Size: 1534712
+SHA256: 78cd96163e6213209e6fc6ae0b2fd9fec466e2bf787c7f0940c7315e4f8f79db
 Readme: apps/fruityfish/README_2bfcd6a1.md
 
 Package: fruityfish_radio
-Version: 0.4.2
-Date: 2026-12-19
+Version: 0.4.3
+Date: 2026-12-20
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -360,10 +358,8 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Separate volume control & output settings for on foot and in vehicles
  - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - Haptics timing, haptics sync and the controller speaker's delay now change right away, mid-song
- - Fixed Haptics timing working backwards: higher numbers now make the haptics come earlier, and the controller speaker stays in time with the TV. If you changed it in 0.5.1, check it again. Update FruityMusic radio to 0.4.2 as well
- - After you pick a tab, Left and Right keep moving between tabs until you go up or down
- - Built on FruitBasket 0.3.6
+Changes: - Song and station names with emoji no longer show boxes! On the phone and the car radio. A song or station with no cover art gets its emoji as the cover instead. Update FruityMusic radio to 0.4.3 as well
+ - Built on FruitBasket 0.3.7
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -371,9 +367,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.4.2_bae6dc30.elf
-Size: 3499352
-SHA256: bae6dc309aa21b593cb566f1a5ddce2c9be05f990f9bc142f88811eb5d361dbc
+Filename: apps/fruityfish_radio/fruityfish_radio_0.4.3_6d388fa7.elf
+Size: 4450152
+SHA256: 6d388fa73fba09c215cca3d3ae68dbb440975d5ff924f55d76d47fc0509d46f5
 Readme: apps/fruityfish_radio/README_2bfcd6a1.md
 
 Package: gullybird

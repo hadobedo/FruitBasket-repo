@@ -1,9 +1,9 @@
-# Adds the latest GitHub release of each app in mirrors.json (FruityMusic, ps5-mvfg, ...) to this repo: hourly, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
+# Adds the latest GitHub release of each app in mirrors.json (FruityMusic, ps5-mvfg, ...) to this repo: every 10 minutes (when GitHub gets to it), by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
 # come from `make repo` in FruitBasket, which keeps the rest.
 name: update
 on:
-  schedule:
-    - cron: '17 * * * *'
+  schedule:   # (GitHub runs scheduled jobs when it can and skips many: asking every 10 minutes gets more of them in)
+    - cron: '7-59/10 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [release]
