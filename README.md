@@ -71,6 +71,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `fruitdoom` | [FruitDoom](https://github.com/rigid94/FruitDoom) by rigid94, with [Freedoom: Phase 1](https://freedoom.github.io/) | GPL-3.0; Freedoom BSD-3-Clause |
 | `ufoairsupport` | [UFO Air Support](https://github.com/bemfavivaEC807E52/gtavi-ps5-ufo-air-support) by bemfavivaEC807E52 | GPL-3.0 |
 | `ps5_fgng` | [FGNG](https://github.com/Swordpdf/ps5-fgng) by Swordpdf | GPL-3.0 |
+| `fruitslice` | [FruitSlice](https://github.com/rigid94/FruitSlice) by rigid94 | GPL-3.0 |
 
 ## License
 
