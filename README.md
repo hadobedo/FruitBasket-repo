@@ -68,6 +68,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `fruitscores` | [FruitScores](https://github.com/rigid94/FruitScores) by rigid94 | GPL-3.0 |
 | `fruitstats` | [FruitStats](https://github.com/rigid94/FruitStats) by rigid94 | GPL-3.0 |
 | `fruitweather` | [FruitWeather](https://github.com/rigid94/FruitWeather) by rigid94 | GPL-3.0 |
+| `fruitdoom` | [FruitDoom](https://github.com/rigid94/FruitDoom) by rigid94, with [Freedoom: Phase 1](https://freedoom.github.io/) | GPL-3.0; Freedoom BSD-3-Clause |
 
 ## License
 

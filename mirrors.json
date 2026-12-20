@@ -18,5 +18,6 @@
  {"slug": "fruitscape", "github": "rigid94/FruitScape", "install": "install-fruitscape.elf", "author": "rigid94"},
  {"slug": "fruitscores", "github": "rigid94/FruitScores", "install": "install-fruitscores.elf", "author": "rigid94"},
  {"slug": "fruitstats", "github": "rigid94/FruitStats", "install": "install-fruitstats.elf", "author": "rigid94"},
- {"slug": "fruitweather", "github": "rigid94/FruitWeather", "install": "install-fruitweather.elf", "author": "rigid94"}
+ {"slug": "fruitweather", "github": "rigid94/FruitWeather", "install": "install-fruitweather.elf", "author": "rigid94"},
+ {"slug": "fruitdoom", "github": "rigid94/FruitDoom", "install": "install-fruitdoom.elf", "author": "rigid94"}
 ]
