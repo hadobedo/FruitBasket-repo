@@ -11,5 +11,6 @@
  {"slug": "ps5_mvfg", "name": "ps5-mvfg (fork) payload", "github": "hadobedo/ps5-mvfg", "asset": "ps5-fg-auto.elf", "description": "Frame generation for GTA VI (MVFG). Starts with FruitBasket, before the game", "start": "boot", "stop": "kill", "running": "name auto-ps5-mvfg.elf; lock /data/ps5-fg/state/auto.pid", "update": "takeover", "author": "Sword_PDF & Nicks_Works"},
  {"slug": "fruitcord", "github": "rigid94/Fruitcord", "install": "fruitcord.elf", "author": "rigid94"},
  {"slug": "digammarn", "github": "Bentley734/Digamma-RN", "install": "install-digammarn.elf", "author": "Bentley734"},
- {"slug": "freebies", "github": "rigid94/FruitFreebies", "install": "install-freebies.elf", "author": "rigid94"}
+ {"slug": "freebies", "github": "rigid94/FruitFreebies", "install": "install-freebies.elf", "author": "rigid94"},
+ {"slug": "fruitchess", "github": "rigid94/FruitChess", "install": "install-fruitchess.elf", "author": "rigid94"}
 ]
