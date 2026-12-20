@@ -8,14 +8,17 @@ on:
   repository_dispatch:
     types: [release]
 permissions:
-  contents: write
+  contents: read   # (the push goes with the publish environment's deploy key: main is protected, and only main's jobs get the key)
 concurrency:
   group: update
 jobs:
   update:
     runs-on: ubuntu-24.04
+    environment: publish
     steps:
       - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.STORE_DEPLOY_KEY }}
       - uses: actions/checkout@v4
         with:
           repository: hadobedo/FruitBasket
