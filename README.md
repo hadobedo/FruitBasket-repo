@@ -51,14 +51,14 @@ Every ELF here is built from public source. Each release's source is tagged in i
 
 | package | source | license |
 | --- | --- | --- |
-| `phoned`, `fruitbasket`, `hello`, `mvfg` | [FruitBasket](https://github.com/hadobedo/FruitBasket) | GPL-3.0 |
+| `phoned`, `fruitbasket`, `hello`, `fgng` | [FruitBasket](https://github.com/hadobedo/FruitBasket) | GPL-3.0 |
 | `fruityfish`, `fruityfish_radio` | [FruityMusic](https://github.com/hadobedo/FruityMusic) | GPL-3.0 |
 | `pedswap` | [PedSwitcher](https://github.com/hadobedo/PedSwitcher) | GPL-3.0 |
 | `gullybird` | [Gully Bird](https://github.com/hadobedo/GullyBird) | GPL-3.0 |
 | `digamma` | [Digamma](https://github.com/Bentley734/Digamma) by Bentley734 | GPL-3.0 |
+| `digammarn` | [Digamma RN](https://github.com/Bentley734/Digamma-RN) by Bentley734 | GPL-3.0 |
 | `sixify` | [Sixify](https://github.com/Bentley734/Sixify) by Bentley734 | GPL-3.0 |
 | `plexvideo` | [Netsix](https://github.com/Bentley734/Netsix) by Bentley734 | GPL-3.0 |
-| `ps5_mvfg` | [ps5-mvfg (fork)](https://github.com/hadobedo/ps5-mvfg) (`ps5_mvfg_testNN.elf` = tag `base-ps5-testNN`), from Sword_PDF's [ps5-mvfg](https://github.com/mastersword64/ps5-mvfg) | GPL-3.0 |
 | `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) by rigid94 | GPL-3.0 |
 | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) by rigid94 | GPL-3.0 |
 | `fruitchess` | [FruitChess](https://github.com/rigid94/FruitChess) by rigid94 | GPL-3.0 |
@@ -69,6 +69,8 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `fruitstats` | [FruitStats](https://github.com/rigid94/FruitStats) by rigid94 | GPL-3.0 |
 | `fruitweather` | [FruitWeather](https://github.com/rigid94/FruitWeather) by rigid94 | GPL-3.0 |
 | `fruitdoom` | [FruitDoom](https://github.com/rigid94/FruitDoom) by rigid94, with [Freedoom: Phase 1](https://freedoom.github.io/) | GPL-3.0; Freedoom BSD-3-Clause |
+| `ufoairsupport` | [UFO Air Support](https://github.com/bemfavivaEC807E52/gtavi-ps5-ufo-air-support) by bemfavivaEC807E52 | GPL-3.0 |
+| `ps5_fgng` | [FGNG](https://github.com/Swordpdf/ps5-fgng) by Swordpdf | GPL-3.0 |
 
 ## License
 
