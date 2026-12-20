@@ -12,7 +12,7 @@
  {"slug": "digammarn", "github": "Bentley734/Digamma-RN", "install": "install-digammarn.elf", "author": "Bentley734"},
  {"slug": "freebies", "github": "rigid94/FruitFreebies", "install": "install-freebies.elf", "author": "rigid94"},
  {"slug": "fruitchess", "github": "rigid94/FruitChess", "install": "install-fruitchess.elf", "author": "rigid94"},
- {"slug": "fruitdabs", "github": "rigid94/FruitDabs", "install": "install-fruitdabs.elf", "author": "rigid94"},
+ {"slug": "fruitdabs", "github": "rigid94/FruitDabs", "install": "install-fruitdabs.elf", "author": "rigid94", "description": "Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth. Don't install it alongside Vice City Vapor"},
  {"slug": "fruitsurf", "github": "rigid94/FruitSurf", "install": "install-fruitsurf.elf", "author": "rigid94"},
  {"slug": "fruitscape", "github": "rigid94/FruitScape", "install": "install-fruitscape.elf", "author": "rigid94"},
  {"slug": "fruitscores", "github": "rigid94/FruitScores", "install": "install-fruitscores.elf", "author": "rigid94"},
@@ -20,5 +20,6 @@
  {"slug": "fruitweather", "github": "rigid94/FruitWeather", "install": "install-fruitweather.elf", "author": "rigid94"},
  {"slug": "fruitdoom", "github": "rigid94/FruitDoom", "install": "install-fruitdoom.elf", "author": "rigid94"},
  {"slug": "ufoairsupport", "github": "bemfavivaEC807E52/gtavi-ps5-ufo-air-support", "install": "install-ufoairsupport.elf", "author": "bemfavivaEC807E52"},
- {"slug": "fruitslice", "github": "rigid94/FruitSlice", "install": "install-fruitslice.elf", "author": "rigid94"}
+ {"slug": "fruitslice", "github": "rigid94/FruitSlice", "install": "install-fruitslice.elf", "author": "rigid94"},
+ {"slug": "puffco", "github": "bennyshoes420/vice-city-vapor", "install": "install-vice-city-vapor.elf", "author": "bennyshoes420", "description": "Control a Puffco Peak Pro over the PS5's own Bluetooth. Don't install it alongside FruitDabs"}
 ]
