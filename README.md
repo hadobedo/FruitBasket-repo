@@ -65,6 +65,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) by rigid94 | GPL-3.0 |
 | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) by rigid94 | GPL-2.0-or-later; links NetSurf (GPL-2.0-only) |
 | `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) by rigid94 | GPL-3.0 |
+| `fruitscores` | [FruitScores](https://github.com/rigid94/FruitScores) by rigid94 | GPL-3.0 |
 
 ## License
 
