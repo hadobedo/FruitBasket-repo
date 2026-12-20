@@ -62,6 +62,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) by rigid94 | GPL-3.0 |
 | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) by rigid94 | GPL-3.0 |
 | `fruitchess` | [FruitChess](https://github.com/rigid94/FruitChess) by rigid94 | GPL-3.0 |
+| `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) by rigid94 | GPL-3.0 |
 
 ## License
 
