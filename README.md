@@ -60,6 +60,7 @@ Every ELF here is built from public source. Each release's source is tagged in i
 | `plexvideo` | [Netsix](https://github.com/Bentley734/Netsix) by Bentley734 | GPL-3.0 |
 | `ps5_mvfg` | [ps5-mvfg (fork)](https://github.com/hadobedo/ps5-mvfg) (`ps5_mvfg_testNN.elf` = tag `base-ps5-testNN`), from Sword_PDF's [ps5-mvfg](https://github.com/mastersword64/ps5-mvfg) | GPL-3.0 |
 | `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) by rigid94 | GPL-3.0 |
+| `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) by rigid94 | GPL-3.0 |
 
 ## License
 
