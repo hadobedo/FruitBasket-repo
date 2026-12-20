@@ -235,6 +235,23 @@ Size: 1379768
 SHA256: a49238f19d56f35e7779b95b75a7375d84a576823ed35bcf3c94384e36526e87
 Readme: apps/fruitscores/README_ee3e06b8.md
 
+Package: fruitslice
+Version: 0.1.3
+Date: 2026-12-19
+Name: FruitSlice
+Description: Order Domino's delivery and track it from the phone. Unofficial, cash at the door.
+Depiction: Order a Domino's delivery from the iFruit phone in GTA VI. A FruitBasket app for a jailbroken PS5. Unofficial: not made by, endorsed by, or affiliated with Domino's.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitslice.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 a23765539f5eaace294cf57c80959c7e7bf2676690ccb9904aab7f66e93a5f16
+Author: rigid94
+Icon: apps/fruitslice/icon_7055b3ed6373.bc7
+IconSHA256: 7055b3ed6373cb7707e39af707c54839da1327a23b4a47f3a24600b5b98d87d4
+Filename: apps/fruitslice/fruitslice_0.1.3_3e0ed60a.elf
+Size: 641792
+SHA256: 3e0ed60a9a12e1055ca6a1b7aac0366d1f3f26e7faab847e7896e1dad627e3f3
+Readme: apps/fruitslice/README_62d31bd6.md
+
 Package: fruitstats
 Version: 0.3.3
 Date: 2026-12-19
