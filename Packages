@@ -55,20 +55,20 @@ SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
 Readme: apps/digammarn/README_ca2dfa02.md
 
 Package: fgng
-Version: 1.0.0
-Date: 2026-12-19
+Version: 1.0.1
+Date: 2026-12-24
 Name: FGNG
 Description: FGNG's frame generation settings on the phone
-Changes: First release, for FGNG 1.0
+Changes: Says when settings are paused after Rest Mode
 Author: Nicks_Works
 Icon: apps/fgng/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_fgng
 Replaces: mvfg
 Host: 0.3.6
-Filename: apps/fgng/fgng_1.0.0_de12179a.elf
-Size: 1008960
-SHA256: de12179aff0dd335892ce9d128479fef0489067cf240e46a05a8a8d42c0c075d
+Filename: apps/fgng/fgng_1.0.1_3e1dfb8f.elf
+Size: 1009040
+SHA256: 3e1dfb8f2c1dd4d6287e61098b0acd0307784e9600abb4a03cbec87dd2d61830
 
 Package: freebies
 Version: 0.1.2
@@ -99,8 +99,8 @@ SHA256: 30bced638208e4f12d9a9d2e17e70d4b2cf72d4cc5baf6e5b93c5dc4da864a28
 Readme: apps/freebies/README_94900e0c.md
 
 Package: fruitbasket
-Version: 0.3.7
-Date: 2026-12-20
+Version: 0.3.8
+Date: 2026-12-24
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on your in-game phone.
@@ -110,10 +110,10 @@ Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
 Host: 0.2.0
-Filename: apps/fruitbasket/fruitbasket_0.3.7_e559de6e.elf
+Filename: apps/fruitbasket/fruitbasket_0.3.8_4c0ff3cc.elf
 Size: 1111744
-SHA256: e559de6e641df830596c42c780770e554faea21bf2bc4f5b62d645e101383495
-Readme: apps/fruitbasket/README_df1d689a.md
+SHA256: 4c0ff3cca2fc750b206340755f13b63d0057f9a18806341b446ee6c1cf30d3fc
+Readme: apps/fruitbasket/README_4ac7aeaa.md
 
 Package: fruitchess
 Version: 0.2.2
@@ -436,17 +436,17 @@ SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
 Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
-Version: 0.3.7
-Date: 2026-12-20
+Version: 0.3.8
+Date: 2026-12-24
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.3.7_5b20772b.elf
-Size: 2132536
-SHA256: 5b20772b5d0bc499b63516ccb3e064d827b4c5b152226edbc28e7bb2d9f1098c
+Filename: apps/phoned/phoned_0.3.8_2df9d3f4.elf
+Size: 3018656
+SHA256: 2df9d3f4cdb4332b3eb8bcb2e3bed05669d91e17389781288b9f412b40bbfa95
 
 Package: plexvideo
 Version: 0.2.3

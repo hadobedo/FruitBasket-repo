@@ -16,7 +16,7 @@ Using LeonidaLoader? If GTA VI won't start again after you close it, that comes 
 
 ## Apps
 
-- ps5-mvfg (fork): my fork of Sword_PDF's ps5-mvfg frame generation, with a phone menu. Works alongside ViceTuner, VI-Patch and GTA6-FM. I will switch it to Sword's version once my changes are merged.
+- FGNG: all the settings of Sword_PDF's FGNG frame generation on your phone. install-fgng.elf also installs FGNG itself, version 1.0.0 straight from Sword's release.
 - FruityMusic: play Jellyfin, Plex or local music on the in-game radio.
 - PedSwitcher: copy another ped's look onto Jason or Lucia.
 - Gully Bird: flap a gull through the towers with Cross.
@@ -44,9 +44,11 @@ That's it: the store page's description comes from your README, What's New from 
 ## Credits
 
 - saurik's Cydia, the inspiration
-- Sword_PDF for ps5-mvfg
+- Sword_PDF for FGNG (included in install-fgng.elf, GPL-3.0) and ps5-mvfg
 - Bentley734 for fixes (#1, #2, #4), live pages with DualSense input (#9), and Digamma in the store plus the idea for keeping Circle in apps (#11), and the LeonidaLoader fix (#10)
-- rigid94 for the save-load crash fix (#14), the home icon hang fix and up to 18 apps (#13), stopped apps keeping their icons (#18), toast popups at the TV (#16), the car-radio crash fix (#19) the logo flash fix (#17) and emoji (#20)
+- rigid94 for the save-load crash fix (#14), the home icon hang fix and up to 18 apps (#13), stopped apps keeping their icons (#18), toast popups at the TV (#16), the car-radio crash fix (#19), the logo flash fix (#17) and emoji (#20)
+- ziernaht for finding the page 2 icon bug and its cause (#22)
+- bemfavivaEC807E52 for finding why the PS5 didn't wake from Rest Mode, and the first fix, which ours builds on (store #19)
 - Simple Icons (CC0), PS5 payload SDK
 - The SDK uses React Native, Hermes, Yoga and Mbed TLS
 - Made by Nick's Works (me!)
