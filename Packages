@@ -24,7 +24,7 @@ IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
 Filename: apps/digamma/digamma_0.4.18_9ead7c81.elf
 Size: 10762584
 SHA256: 9ead7c81a33737f7b55ef7d83fa2b4bebd7efc75b04e601c1208e9b2e223514a
-Readme: apps/digamma/README_b0483859.md
+Readme: apps/digamma/README_be66b5fd.md
 
 Package: digammarn
 Version: 0.1.4
@@ -52,7 +52,7 @@ IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
 Filename: apps/digammarn/digammarn_0.1.4_cbd99ddf.elf
 Size: 21641336
 SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
-Readme: apps/digammarn/README_b24f6c2a.md
+Readme: apps/digammarn/README_ca2dfa02.md
 
 Package: fgng
 Version: 1.0.0
@@ -467,7 +467,7 @@ IconSHA256: 6b10844c82d86906a18ed750566b3696ce30cbcff430aad3e1d27e4b42af4f72
 Filename: apps/plexvideo/plexvideo_0.2.3_5cfddd58.elf
 Size: 35152832
 SHA256: 5cfddd5869fa94fe33d15bbc255b1c6e8ce7084a8b4cd22e08148d82e60c330b
-Readme: apps/plexvideo/README_91fd8c26.md
+Readme: apps/plexvideo/README_7884359f.md
 
 Package: ps5_fgng
 Version: 1.0.0
@@ -537,7 +537,7 @@ IconSHA256: 7d48c08a4b78b40506020ae2c33896ed8f56368e444e6629ed42af0891f460d9
 Filename: apps/sixify/sixify_0.1.3_71e5ed34.elf
 Size: 35347720
 SHA256: 71e5ed34e752e97a7158d5805635c3454dec37ed752ae6653698c2b15dcb29ef
-Readme: apps/sixify/README_4c20ca7b.md
+Readme: apps/sixify/README_1f778290.md
 
 Package: t3reader
 Version: 0.1.1
