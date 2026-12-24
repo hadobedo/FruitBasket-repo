@@ -24,7 +24,7 @@ Packages here must be free software: source public under an OSI-approved license
    `{"slug": "myapp", "github": "you/MyApp", "install": "install-myapp.elf"}`.
    `slug` is your app's slug. Say in the PR where the source and license are.
 
-Once it's listed, each new release should usually show up here within a few hours (GitHub runs the check when it can). The app's page in FruitBasket fills itself
+Once it's listed, each new release should usually show up here within about an hour. The app's page in FruitBasket fills itself
 in: its description from the start of your README, What's New from your release notes, and a README page. See
 [the store docs](https://github.com/hadobedo/FruitBasket/blob/main/docs/store.md) for what comes from where.
 
