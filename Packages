@@ -540,8 +540,8 @@ SHA256: 71e5ed34e752e97a7158d5805635c3454dec37ed752ae6653698c2b15dcb29ef
 Readme: apps/sixify/README_1f778290.md
 
 Package: t3reader
-Version: 0.1.1
-Date: 2026-12-16
+Version: 0.1.2
+Date: 2026-12-25
 Name: T3 Code
 Description: Chat, review pull requests and check usage with T3 Code on your PC
 Depiction: The T3 Code mobile app on the phone in GTA VI. Built with FruitBasket’s React Native SDK.
@@ -549,14 +549,13 @@ Depiction: The T3 Code mobile app on the phone in GTA VI. Built with FruitBasket
  You can start a thread, reply with the PS5 keyboard, handle approvals, review pull requests and check usage. The app runs on your PS5 and connects to T3 on your PC.
  .
  Use a trusted LAN. The connection is unencrypted. Someone on the network could read your messages or change requests, including actions on your repos.
-Changes: Enter your PC’s address and pairing code with the PS5 keyboard. Edit the example address to match your PC before connecting. Use a trusted LAN because the connection is unencrypted.
- Live updates now refresh Chats as well as open conversations. Settled threads leave the list. L1 and R1 reach Settings.
+Changes: - Fixed "Connection lost" showing when your chat list is slow to load. It now waits up to 60 seconds, and says T3 is taking too long if it still doesn't load
 Author: Nicks_Works
 Icon: apps/t3reader/icon_0380c29f1f7f.bc7
 IconSHA256: 0380c29f1f7f49c26e40699d8d0a4e09334a206cde910cabc1b07d1c233a2de6
-Filename: apps/t3reader/t3reader_0.1.1_835a4e98.elf
-Size: 13576312
-SHA256: 835a4e98b9b1b3d9a97bda9ad480e4c03c1f4cd582736d2775e304887ef2253c
+Filename: apps/t3reader/t3reader_0.1.2_57c2c124.elf
+Size: 13557456
+SHA256: 57c2c124c624d12ef15d118a9cda3b9a878135a7fade53c16b875856156fd36f
 Readme: apps/t3reader/README_68961afb.md
 
 Package: ufoairsupport
