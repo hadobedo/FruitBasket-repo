@@ -557,7 +557,7 @@ IconSHA256: 0380c29f1f7f49c26e40699d8d0a4e09334a206cde910cabc1b07d1c233a2de6
 Filename: apps/t3reader/t3reader_0.1.1_835a4e98.elf
 Size: 13576312
 SHA256: 835a4e98b9b1b3d9a97bda9ad480e4c03c1f4cd582736d2775e304887ef2253c
-Readme: apps/t3reader/README_fba7a4ca.md
+Readme: apps/t3reader/README_68961afb.md
 
 Package: ufoairsupport
 Version: 1.0.3
