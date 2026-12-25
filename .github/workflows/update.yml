@@ -1,9 +1,8 @@
 # Adds the latest GitHub release of each app in mirrors.json (FruityMusic, ps5-mvfg, ...) to this repo: about once an hour, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
 # come from `make repo` in FruitBasket, which keeps the rest.
 #
-# GitHub runs only a few of a schedule's jobs a day, so each run starts the next one itself: `next` sits in the "hourly"
-# environment, whose wait timer (Settings, Environments) holds it for an hour without a runner. The schedule starts
-# this again if that ever stops.
+# GitHub runs only a few of a schedule's jobs a day, so each run starts hourly.yml, which waits an hour and starts this
+# again. The schedule starts it all again if that ever stops.
 name: update
 on:
   schedule:
@@ -17,7 +16,7 @@ jobs:
   update:
     runs-on: ubuntu-24.04
     environment: publish
-    concurrency:   # (here and not on the whole workflow, or a waiting `next` would hold up the other runs)
+    concurrency:
       group: update
     steps:
       - uses: actions/checkout@v4
@@ -45,16 +44,10 @@ jobs:
     needs: update
     if: always()   # (a failed update is tried again in an hour)
     runs-on: ubuntu-24.04
-    environment:
-      name: hourly
-      deployment: false   # (only for its wait timer)
     permissions:
-      actions: write   # (to start the next run)
+      actions: write   # (to start hourly.yml)
     steps:
-      - name: Start the next run
+      - name: The next update, in an hour
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          newest=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?branch=main&per_page=1" --jq '.workflow_runs[0].id')
-          [ "$newest" = "$GITHUB_RUN_ID" ] || { echo "run $newest is newer and starts the next one"; exit 0; }
-          gh workflow run update.yml -R "$GITHUB_REPOSITORY" --ref main
+        run: gh workflow run hourly.yml -R "$GITHUB_REPOSITORY" --ref timer
