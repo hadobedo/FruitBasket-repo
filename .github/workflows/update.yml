@@ -1,21 +1,27 @@
-# Adds the latest GitHub release of each app in mirrors.json (FruityMusic, ps5-mvfg, ...) to this repo: hourly, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
+# Adds the latest GitHub release of each app in mirrors.json (FruityMusic, ps5-mvfg, ...) to this repo: about once an hour, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
 # come from `make repo` in FruitBasket, which keeps the rest.
+#
+# GitHub runs only a few of a schedule's jobs a day, so each run starts hourly.yml, which waits an hour and starts this
+# again. The schedule starts it all again if that ever stops.
 name: update
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7-59/10 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [release]
 permissions:
-  contents: write
-concurrency:
-  group: update
+  contents: read   # (the push goes with the publish environment's deploy key: main is protected, and only main's jobs get the key)
 jobs:
   update:
     runs-on: ubuntu-24.04
+    environment: publish
+    concurrency:
+      group: update
     steps:
       - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.STORE_DEPLOY_KEY }}
       - uses: actions/checkout@v4
         with:
           repository: hadobedo/FruitBasket
@@ -34,3 +40,14 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
             commit -q -m "Latest releases: $(git diff --cached --name-only -- 'apps/*.elf' | xargs -rn1 basename | tr '\n' ' ')"
           git push
+  next:
+    needs: update
+    if: always()   # (a failed update is tried again in an hour)
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write   # (to start hourly.yml)
+    steps:
+      - name: The next update, in an hour
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hourly.yml -R "$GITHUB_REPOSITORY" --ref timer

@@ -1,9 +1,9 @@
 Package: digamma
-Version: 0.4.17
+Version: 0.4.18
 Date: 2026-12-16
 Name: Digamma
 Description: Game Boy, GBA, NES, SNES and Genesis games on the iFruit phone
-Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. Use official FruitBasket v0.2.9 for app audio, Options as Start, HD skins and all eight menu styles. This build targets the official host only.
+Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. Use official FruitBasket v0.3.0 for app audio, Options as Start, HD skins and all eight menu styles. This build targets the official host only.
  .
  Quick Resume puts your last cartridge at the top of the library. Choose a controller skin, save a state or hold L1 for the controls. The eight menu themes have matching launch screens and optional home icons.
  .
@@ -11,22 +11,96 @@ Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo 
  ·  ·  ·  ·
  .
  The first image shows the eight source designs. The remaining previews use the FruitBasket SDK and original demo cartridges.
-Changes: - Choose Match theme or pin one of eight home icons in Settings → App icon. The phone uses the saved choice at the next full FruitBasket startup. The splash follows the menu theme.
- - The library puts Quick Resume first and shows a game count for each system. Settings now previews the controller skin.
- - Switching from an SP skin keeps the D-pad and buttons aligned below the game.
- Use FruitBasket 0.2.9 on PS5. Back up your saves and states before upgrading. Installation, FTP instructions and previews
- Thanks to hadobedo for FruitBasket and the audio and controller work in Digamma PR #2.
+Changes: Smoother game audio for the original PS5 Digamma. This update brings over the playback changes from Digamma RN v0.1.3.
+ - A small audio buffer and retries help music stay steady through brief stalls.
+ - Quick Resume can save between frames just before a routine battery save.
+ - FruitBasket 0.3.0 can confirm that skin artwork is visible, so the app can skip repeat transfers.
+ Close GTA VI, back up your saves and run install-digamma.elf. Keep your existing Digamma folder. RN stays separate. Setup and FTP instructions
+ Desktop tests passed with GBA playback and simulated timing gaps. This build still needs a PS5 gameplay check.
+ Thanks to hadobedo for FruitBasket and the original audio and controls work.
 Author: Bentley734
 Icon: apps/digamma/icon_385c76dac718.bc7
 IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
-Filename: apps/digamma/digamma_0.4.17_39364cbf.elf
-Size: 10778176
-SHA256: 39364cbf840800d8050aa123f38da0c099f468a94e38c749f9cd84627f94f4a6
-Readme: apps/digamma/README_bd8fb026.md
+Filename: apps/digamma/digamma_0.4.18_9ead7c81.elf
+Size: 10762584
+SHA256: 9ead7c81a33737f7b55ef7d83fa2b4bebd7efc75b04e601c1208e9b2e223514a
+Readme: apps/digamma/README_be66b5fd.md
+
+Package: digammarn
+Version: 0.1.4
+Date: 2026-12-19
+Name: Digamma
+Description: Play six classic systems on iFruit with a React Native library and independent saves.
+Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, SNES and Genesis games on the iFruit phone. This edition pairs a React Native library with Digamma's native player. Choose from eight themes, matching splash screens and launcher icons.
+ .
+ Both editions appear as Digamma on iFruit. Each has its own ROM library, saves and Quick Resume. Choose different icons in Settings to tell them apart. Bring your own games.
+ .
+ Download Digamma v0.1.4 for FruitBasket 0.3.0. Browse 17 built-in controller options and your own PNGs in Settings. The preview changes as you scroll, and the volume bar shows your current level.
+ .
+ ...
+Changes: Preview controller skins in Settings before starting a game. Use Left and Right to browse the 17 built-in choices and your own PNGs. Cross advances to the next skin.
+ - The name on iFruit and in FruitBasket is now Digamma. Your library, saves, and settings stay in the same folder.
+ - Standard skins show the controls up close. Rayquaza SP shows the full lid and controls, and Plain shows “Screen only.”
+ - The counter shows your place in the list. If a custom PNG cannot be displayed, the preview flags it as invalid.
+ - All ten settings fit on one screen, with a volume bar beside the percentage.
+ Desktop renders of Digamma with fictional game names. The top row shows GBC Dandelion, Rayquaza SP and Atomic Purple.
+ Use FruitBasket 0.3.0. Close GTA VI and choose one download.
+ ...
+Author: Bentley734
+Icon: apps/digammarn/icon_385c76dac718.bc7
+IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
+Filename: apps/digammarn/digammarn_0.1.4_cbd99ddf.elf
+Size: 21641336
+SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
+Readme: apps/digammarn/README_ca2dfa02.md
+
+Package: fgng
+Version: 1.0.1
+Date: 2026-12-24
+Name: FGNG
+Description: FGNG's frame generation settings on the phone
+Changes: Says when settings are paused after Rest Mode
+Author: Nicks_Works
+Icon: apps/fgng/icon_7646ea7d1072.bc7
+IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
+Depends: ps5_fgng
+Replaces: mvfg
+Host: 0.3.6
+Filename: apps/fgng/fgng_1.0.1_3e1dfb8f.elf
+Size: 1009040
+SHA256: 3e1dfb8f2c1dd4d6287e61098b0acd0307784e9600abb4a03cbec87dd2d61830
+
+Package: freebies
+Version: 0.1.2
+Date: 2026-12-19
+Name: FruitFreebies
+Description: Free stuff near you from Trash Nothing, with alerts for new listings
+Depiction: Free stuff near you on the GTA VI phone, for FruitBasket on a PS5.
+ .
+ It lists what people are giving away around your ZIP code, newest first, shows each listing with its photos, opens the listing's page in the PS5's browser, and puts a toast on screen while you play when something new is listed.
+ .
+ The listings come from Trash Nothing through its public API. FruitFreebies is not made by or connected with Trash Nothing, and it is not the Freebie Alerts app: that app has no public API, so this one reads one of the open sources such apps draw on.
+ .
+ - Free items around a US ZIP code, within 5, 10, 25 or 50 miles, with each one's age and distance
+ - Search, and more pages
+ - Photos and the description on the phone's own screen
+ - Alerts for new listings, for everything or only for words you choose
+ .
+ ...
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-freebies.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 6e398e02eed339ea1f25b1ce88b0d77f128a657b93179b2832765e78e9931ce5
+Author: rigid94
+Icon: apps/freebies/icon_ddfbab30d684.bc7
+IconSHA256: ddfbab30d6843945b797bdcc0d7c3c37afb60453ceec66774f2996398cf01589
+Filename: apps/freebies/freebies_0.1.2_30bced63.elf
+Size: 1216648
+SHA256: 30bced638208e4f12d9a9d2e17e70d4b2cf72d4cc5baf6e5b93c5dc4da864a28
+Readme: apps/freebies/README_94900e0c.md
 
 Package: fruitbasket
-Version: 0.3.0
-Date: 2026-12-15
+Version: 0.3.9
+Date: 2026-12-26
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on your in-game phone.
@@ -35,14 +109,227 @@ Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.3.0_809c485b.elf
-Size: 1079048
-SHA256: 809c485be778a603e95320dfb3f4388e7536e2c2a400203eaa43e07314d991ab
-Readme: apps/fruitbasket/README_079fe61d.md
+Host: 0.2.0
+Filename: apps/fruitbasket/fruitbasket_0.3.9_65d8ed99.elf
+Size: 1111744
+SHA256: 65d8ed993c52e0366c03fdcab2f499396c3e6248655a9bf5684bdff2a69d3f8c
+Readme: apps/fruitbasket/README_4ac7aeaa.md
+
+Package: fruitchess
+Version: 0.2.2
+Date: 2026-12-19
+Name: FruitChess
+Description: Play chess on Lichess against a friend or the computer, on the phone
+Depiction: Chess against a friend, or the computer, on the in-game phone: a FruitBasket app that plays on Lichess through its official Board API. The board is drawn on the phone and played with the controller.
+ .
+ The board as the app draws it (made by the drawing test on a PC, not a screenshot from the console).
+ .
+ Not made by, or affiliated with, Lichess or Chess.com.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitchess.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 7ea5d508300d44d10caa6855b28375e9b4ea6809af3f2722865b37ccc9f1355c
+Author: rigid94
+Icon: apps/fruitchess/icon_c5058bf0cd11.bc7
+IconSHA256: c5058bf0cd1140d9569892345be0d2d75f8aeee64e2907b455415c223d0eeced
+Filename: apps/fruitchess/fruitchess_0.2.2_752ece33.elf
+Size: 809632
+SHA256: 752ece335c37bda42e7e05b0185720b888a86367f7f03237f8ea5cd2a10a1f12
+Readme: apps/fruitchess/README_994bb9a8.md
+
+Package: fruitcord
+Version: 1.1.2
+Date: 2026-12-19
+Name: Fruitcord
+Description: Unofficial Discord client: a bot of yours reads and writes from the phone
+Depiction: An unofficial Discord client for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. It signs in as a Discord bot that you make. On the in-game phone you read the servers the bot is in, write and reply with the console keyboard, and get a toast in the game when someone writes to the bot or mentions it or you.
+ .
+ Fruitcord is not made by, endorsed by or connected to Discord Inc.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send fruitcord.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 af4f66d206130792911c7a4b2bb067e720183d3779ecdceba7de737ad155c8f3
+Author: rigid94
+Icon: apps/fruitcord/icon_6028278a27c5.bc7
+IconSHA256: 6028278a27c5c611baede6c28e9ecc8e38eafc95b0b3d54a12a064eaa2b0faea
+Filename: apps/fruitcord/fruitcord_1.1.2_63661acb.elf
+Size: 9632248
+SHA256: 63661acb81b3128e7d292bd3f48ac351e9ec4f44f5f6fc970d2b2a6106283dd7
+Readme: apps/fruitcord/README_bac669d4.md
+
+Package: fruitdabs
+Version: 3.0
+Date: 2026-12-23
+Name: FruitDabs
+Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth. Don't install it alongside Vice City Vapor
+Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
+ .
+ 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included. 3.0 adds a color palette, eight heat profiles, boost settings, more heat or time in the middle of a dab, a real countdown and Bluetooth that other FruitBasket apps can share.
+ .
+ The phone is a real screenshot of 3.0's Home page. The Puffco and the hand that holds it were added to the picture.
+ .
+ ...
+Changes: - New home icon: the Peak Pro in Home's ring of light, in rainbow colors.
+ - Shares Bluetooth with other FruitBasket apps: it says which app is using it, waits, and lets go when it is done.
+ - Color palette: pick a color straight from it with the D-pad and Cross. It replaces the wheel and its Presets row.
+ - Eight heat profiles: four more, kept on the PS5, that swap with the one in use.
+ - Boost Settings: the heat and the time a boost adds, for each profile or for all of them.
+ - Fully Charged notification.
+ - Cleaning reminder every 20 dabs, or as often as you like (Stats).
+ - Real countdown: the time left is now the Puffco's own, boosts included.
+ - +10°F and +10 Sec in the middle of a dab, and Boost now adds what Boost Settings says.
+ - Battery details: dabs left on this charge, and the time until it is charged.
+ ...
+Author: rigid94
+Icon: apps/fruitdabs/icon_c15555f5fb29.bc7
+IconSHA256: c15555f5fb295e322b2a029a41c8eed29da3dbc0c01c92f3c60106f09b2a0ccd
+Host: 0.2.9
+Filename: apps/fruitdabs/fruitdabs_3.0_3ec6563e.elf
+Size: 2720496
+SHA256: 3ec6563e3ee58c3e21688a579c017e874dc16382d66c1ef760d420acec9b66c6
+Readme: apps/fruitdabs/README_f6b398c1.md
+
+Package: fruitdoom
+Version: 0.1.1
+Date: 2026-12-19
+Name: FruitDoom
+Description: Doom on the phone, with the free Freedoom levels
+Depiction: FruitDoom plays Doom on the phone: the classic engine (Chocolate Doom by way of doomgeneric) with Freedoom: Phase 1, four free episodes and 36 levels, sound effects and music.
+ D-pad to move and turn, Cross to fire, Square to open doors, L1 / R1 to step aside. GTA does not pause while you play.
+ Got a WAD you own? Copy it to /data/fruitbasket/apps/fruitdoom/wads/ and choose it on the start screen.
+ Unofficial. Not made by or connected to id Software, ZeniMax or Rockstar Games.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitdoom.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 56aa2d7b3a9347f480b7e32b2ab2ff893f8a0064c33ab5750e367d7378dace0a
+ Unofficial. Not made by or connected to id Software, ZeniMax, Bethesda or Rockstar Games. The Freedoom project does not endorse this app.
+Author: rigid94
+Icon: apps/fruitdoom/icon_624bc6011a99.bc7
+IconSHA256: 624bc6011a997f3ab988eac503af3ea5280accfc0b689daa76662fb729bc06cd
+Filename: apps/fruitdoom/fruitdoom_0.1.1_b3fb3c04.elf
+Size: 11455688
+SHA256: b3fb3c04757808170420165e9453db6a4905a6a315cb50b6023a87873a2e77a1
+Readme: apps/fruitdoom/README_85e3b6d7.md
+
+Package: fruitscape
+Version: 0.1.2
+Date: 2026-12-19
+Name: FruitScape
+Description: Old School RuneScape on the phone: your RuneLite window, streamed from your PC
+Depiction: FruitScape shows the RuneLite window of your own PC on the phone and sends the pointer, clicks and a few keys back.
+ RuneLite itself stays on the PC: run FruitScape Host there (it comes with the app, see its GitHub page) and pair the console once with the code it shows.
+ For your home network. Not made by or connected to Jagex or RuneLite.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitscape.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 322a8d202e25c5ecf8b5d0242ee245aef586fbace908a9eee038c96e13bf5204
+Author: rigid94
+Icon: apps/fruitscape/icon_14ce20c8ce60.bc7
+IconSHA256: 14ce20c8ce607aad3e74ae7a6b34a438b079de4e601de8f4ff24cb380c93a0f0
+Filename: apps/fruitscape/fruitscape_0.1.2_91fbc82f.elf
+Size: 606440
+SHA256: 91fbc82f2bb97595d2b655e523ffa8c8c25656b2771320e7c75f43dc50f84202
+Readme: apps/fruitscape/README_a5df9f53.md
+
+Package: fruitscores
+Version: 0.4.3
+Date: 2026-12-19
+Name: FruitScores
+Description: Live scores, with a toast and a buzz when your team scores. Unofficial.
+Depiction: Live sports scores on the GTA VI in-game phone, for FruitBasket on a PS5. Follow up to 20 teams. When one of them scores, the game shows a toast and the controller can buzz, with the phone put away too. Any other game can be picked for alerts as well.
+ .
+ Leagues: NFL, NBA, MLB, NHL, WNBA, college football, men's college basketball, Premier League, MLS, La Liga, Bundesliga, Serie A, Ligue 1, Liga MX, Champions League.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitscores.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 f689bc986f340732088be9c9efcae3d8102d0ab5f1b4dedb63f7e70f23ec4507
+Author: rigid94
+Icon: apps/fruitscores/icon_e34a73ab7c76.bc7
+IconSHA256: e34a73ab7c76ca3316bc11280ab1164276c9a3167bf887dbdd2db7314785b31f
+Filename: apps/fruitscores/fruitscores_0.4.3_a49238f1.elf
+Size: 1379768
+SHA256: a49238f19d56f35e7779b95b75a7375d84a576823ed35bcf3c94384e36526e87
+Readme: apps/fruitscores/README_ee3e06b8.md
+
+Package: fruitslice
+Version: 0.1.3
+Date: 2026-12-19
+Name: FruitSlice
+Description: Order Domino's delivery and track it from the phone. Unofficial, cash at the door.
+Depiction: Order a Domino's delivery from the iFruit phone in GTA VI. A FruitBasket app for a jailbroken PS5. Unofficial: not made by, endorsed by, or affiliated with Domino's.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitslice.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 a23765539f5eaace294cf57c80959c7e7bf2676690ccb9904aab7f66e93a5f16
+Author: rigid94
+Icon: apps/fruitslice/icon_7055b3ed6373.bc7
+IconSHA256: 7055b3ed6373cb7707e39af707c54839da1327a23b4a47f3a24600b5b98d87d4
+Filename: apps/fruitslice/fruitslice_0.1.3_3e0ed60a.elf
+Size: 641792
+SHA256: 3e0ed60a9a12e1055ca6a1b7aac0366d1f3f26e7faab847e7896e1dad627e3f3
+Readme: apps/fruitslice/README_62d31bd6.md
+
+Package: fruitstats
+Version: 0.3.3
+Date: 2026-12-19
+Name: FruitStats
+Description: The PS5's temperatures, fan, memory and running payloads
+Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only reads: it changes no setting and stops no payload.
+ .
+ - Now: CPU and chip temperature, fan, CPU load, game memory, graphics and CPU power.
+ - History: temperatures and fan over the last 10 minutes or hour. It starts over when the app restarts.
+ - Running: every payload, its memory and how long it has run. FruitBasket apps show their names.
+ - System: °C or °F, an optional heat alert (off by default), free space, uptime and firmware.
+ .
+ Needs FruitBasket 0.2.9 or later. Checked on firmware 13.60 only; a reading another firmware lacks shows "--".
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitstats.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 fbbfc67e40c8e33badc609d6fd4580faf4e017f63b087cb0984bc69d853e6e5f
+Author: rigid94
+Icon: apps/fruitstats/icon_b1996708adac.bc7
+IconSHA256: b1996708adac6b2d93c789b22b00de50ed2604d2d5987e9bd87a2ae702a1dae7
+Filename: apps/fruitstats/fruitstats_0.3.3_73df07fc.elf
+Size: 610152
+SHA256: 73df07fc44676f43d5361eaf7154c27dcf439d9597404441b831a984599927a4
+Readme: apps/fruitstats/README_7fccc106.md
+
+Package: fruitsurf
+Version: 0.3.2
+Date: 2026-12-19
+Name: FruitSurf
+Description: A small web browser with ad block and MP4 video
+Depiction: A small web browser for the in-game phone in GTA VI, with an ad block and MP4 video: a FruitBasket app for a jailbroken PS5. Pages are drawn by NetSurf 3.11 on the console itself and steered with the controller.
+ .
+ A screenshot from the PS5.
+ .
+ Not made by or affiliated with the NetSurf project.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitsurf.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 384bc059e92120523bcbc759ba8deb924538293cac3262a9e4a7843a48435f6b
+Author: rigid94
+Icon: apps/fruitsurf/icon_50aa04cf68d0.bc7
+IconSHA256: 50aa04cf68d0b34a8b4a606cbf310b22192c48306f9d6f276d9a528e7e30bac5
+Filename: apps/fruitsurf/fruitsurf_0.3.2_74ba78b3.elf
+Size: 14694480
+SHA256: 74ba78b3ee42ca3267e2cdca5dfa9ac21df2d8b9bcc14b91e7aed012e6f8b21f
+Readme: apps/fruitsurf/README_4ab295df.md
+
+Package: fruitweather
+Version: 0.1.2
+Date: 2026-12-19
+Name: FruitWeather
+Description: Forecast, rain radar and storm alerts from the National Weather Service. Unofficial.
+Depiction: The forecast, rain radar and storm alerts on the GTA VI phone, as a FruitBasket app.
+ .
+ > Don't rely on FruitWeather as your only warning. It works only while GTA VI and the app are running, and alerts can > arrive late or not at all. Keep phone emergency alerts or a NOAA Weather Radio on.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitweather.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 1128bebb7bd736af9d4fa4ca0366708fe8eedced992ac462f335329b563eb0d3
+Author: rigid94
+Icon: apps/fruitweather/icon_e92da861b83b.bc7
+IconSHA256: e92da861b83b66f6e4d00f49317929e7f689fa1cb8d2168abac4bc1c5c2d45b4
+Filename: apps/fruitweather/fruitweather_0.1.2_41d0a5a5.elf
+Size: 4478712
+SHA256: 41d0a5a55a083d857c4c333d56cf2c12d32506605845011e7b253f6f5bb22dcd
+Readme: apps/fruitweather/README_2c4f76ba.md
 
 Package: fruityfish
-Version: 0.2.7
-Date: 2026-12-16
+Version: 0.5.3
+Date: 2026-12-20
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -53,20 +340,23 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
- - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Now Playing and the home screen card show the game station's picture while you're tuned to one, even with the radio wheel open, and the right one when you switch stations. Album art shows only on FruityMusic
+ - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
+ - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
+Changes: - Song and station names with emoji no longer show boxes! On the phone and the car radio. A song or station with no cover art gets its emoji as the cover instead. Update FruityMusic radio to 0.4.3 as well
+ - Built on FruitBasket 0.3.7
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.7_1f67fc0a.elf
-Size: 1301792
-SHA256: 1f67fc0a5df371f7a3efb5f09e863bb36e1e399789176404129ee4ade75042b2
-Readme: apps/fruityfish/README_2da783ea.md
+Host: 0.2.0
+Filename: apps/fruityfish/fruityfish_0.5.3_78cd9616.elf
+Size: 1534712
+SHA256: 78cd96163e6213209e6fc6ae0b2fd9fec466e2bf787c7f0940c7315e4f8f79db
+Readme: apps/fruityfish/README_2bfcd6a1.md
 
 Package: fruityfish_radio
-Version: 0.2.7
-Date: 2026-12-16
+Version: 0.4.3
+Date: 2026-12-20
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -77,8 +367,10 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
- - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Now Playing and the home screen card show the game station's picture while you're tuned to one, even with the radio wheel open, and the right one when you switch stations. Album art shows only on FruityMusic
+ - Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
+ - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
+Changes: - Song and station names with emoji no longer show boxes! On the phone and the car radio. A song or station with no cover art gets its emoji as the cover instead. Update FruityMusic radio to 0.4.3 as well
+ - Built on FruitBasket 0.3.7
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -86,10 +378,10 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.7_e8376e6d.elf
-Size: 963640
-SHA256: e8376e6df4647bfe7d68ce4cb5caabe8366a51a63a7d96ace5123f2c6376acfd
-Readme: apps/fruityfish_radio/README_2da783ea.md
+Filename: apps/fruityfish_radio/fruityfish_radio_0.4.3_6d388fa7.elf
+Size: 4450152
+SHA256: 6d388fa73fba09c215cca3d3ae68dbb440975d5ff924f55d76d47fc0509d46f5
+Readme: apps/fruityfish_radio/README_2bfcd6a1.md
 
 Package: gullybird
 Version: 0.1.3
@@ -122,20 +414,6 @@ Size: 10185864
 SHA256: 22767bc8d5ee0c1e323e53511342b68e65979037f9cd04d5bfbd86a8484b1e5a
 Readme: apps/hello/README_588cde82.md
 
-Package: mvfg
-Version: 0.1.1
-Date: 2026-12-15
-Name: ps5-mvfg (fork)
-Description: ps5-mvfg's frame generation menu on the phone
-Changes: Closes when you leave it, so it no longer takes up an app slot (needs FruitBasket 0.3.0). Open it again from Installed > Start. Frame generation keeps running either way
-Author: Nicks_Works
-Icon: apps/mvfg/icon_7646ea7d1072.bc7
-IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
-Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1.1_809bd5ba.elf
-Size: 483808
-SHA256: 809bd5baed3062d5f3a048cbe7604d85bd1c83f3767cfd48c82c7049bb88bb70
-
 Package: pedswap
 Version: 0.1.6
 Date: 2026-12-14
@@ -155,49 +433,115 @@ IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
 Filename: apps/pedswap/pedswap_0.1.6_4aa83284.elf
 Size: 552248
 SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
-Readme: apps/pedswap/README_dcc005a8.md
+Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
-Version: 0.3.0
-Date: 2026-12-15
+Version: 0.3.9
+Date: 2026-12-26
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.3.0_836aea35.elf
-Size: 2066688
-SHA256: 836aea357326ceefc6431b46edb8aee9cd3a25bb1cb5d73d67f3503d452af0e9
+Filename: apps/phoned/phoned_0.3.9_b37e9dc8.elf
+Size: 3018752
+SHA256: b37e9dc8568dcdf6ae01365082af1db0e30c96df2cfc2247334a191da2749563
 
-Package: ps5_mvfg
-Version: test32
-Date: 2026-12-09
-Name: ps5-mvfg (fork) payload
-Description: Frame generation for GTA VI (MVFG). Starts with FruitBasket, before the game
-Changes: Frame generation for PPSA38500 01.002.001, built on the current Swordpdf/ps5-mvfg main (13e23e1, V0.10 TEST 5Y) with my open PRs (Swordpdf/ps5-mvfg#40, #148), Andrea17982's Swordpdf/ps5-mvfg#236, ziernaht's Swordpdf/ps5-mvfg#242 and #243, and the phone menu mirror for FruitBasket (coming soon) on top.
- One file, send it once per boot. ps5-fg-auto.elf is the auto-launcher: send it once after jailbreaking (or autoload it) and frame generation arms at every game launch. If an older auto-launcher is running, this one replaces it. Don't run two ps5-fg builds at once (for example an older one installed as a FruitBasket boot app, coming soon): only one should be armed.
+Package: plexvideo
+Version: 0.2.3
+Date: 2026-12-19
+Name: Netsix
+Description: Stream movies and TV from your Plex server on the iFruit phone
+Depiction: Watch movies and TV from your Plex Media Server on the iFruit phone. Netsix uses official FruitBasket 0.2.9 for video display and TV audio. It keeps the earlier Plex Video folder name, plexvideo, so upgrades can read an existing connection and watch positions.
+ .
+ Choose a library, browse episodes or pick up where you left off with Continue Watching. Choose the stream quality and volume, then customize the colors and home icon. Playback updates your Plex watch history.
+Changes: - Watch movies and TV from your Plex server on the iFruit phone. Pick up an episode with Continue Watching and move to the next episode from the player.
+ - Adjust video quality and volume. Sixify pauses during playback.
+ - Choose one of eight themes. Match the home icon to your theme or pin a favorite in Settings → App icon. Restart FruitBasket to apply the home icon.
+ Requires FruitBasket 0.2.9 on PS5 and a Plex Media Server with transcoding. Enable App audio. Netsix keeps the plexvideo folder for your connection and watch positions. Installation, Plex setup and previews
+ Thanks to Nick’s Works for FruitBasket and the FruityFish (now FruityMusic) networking and BC7 code. Credits
+Author: Bentley734
+Icon: apps/plexvideo/icon_6b10844c82d8.bc7
+IconSHA256: 6b10844c82d86906a18ed750566b3696ce30cbcff430aad3e1d27e4b42af4f72
+Filename: apps/plexvideo/plexvideo_0.2.3_5cfddd58.elf
+Size: 35152832
+SHA256: 5cfddd5869fa94fe33d15bbc255b1c6e8ce7084a8b4cd22e08148d82e60c330b
+Readme: apps/plexvideo/README_7884359f.md
+
+Package: ps5_fgng
+Version: 1.0.0
+Date: 2026-12-19
+Name: FGNG payload
+Description: Frame generation for GTA VI (FrameGen NextGeneration). Starts with FruitBasket, before the game
+Changes: FGNG is the next generation of ps5-mvfg: written again from an empty tree by bsk193 and Sword, for less memory and a smaller file. MOTION and FSR3 as before, settings in the game's own Settings menu (FGNG Settings) and on a web page for your phone, and a second build with Lossless Scaling's LSFG 4.0.
+ Asset · Console · What it does
+ ps5-fg-ng-1.0.0.elf · PS5 and PS5 Pro · Recommended. FGNG with MOTION and FSR3. Send it once; every start of the game gets it until the console restarts.
+ ps5-fg-ng-1.0.0-lsfg4.elf · PS5 and PS5 Pro · The same, with Lossless Scaling's LSFG 4.0 in MOTION's place once its pack is on the console (4K output only). Without the pack it is the file above.
+ fgng-lsfg4-kit-2.tar.xz · a Windows PC with WSL · Makes the LSFG 4 pack from your own copy of Lossless Scaling. Holds no part of Lossless Scaling.
  ...
+Author: Swordpdf
 Kind: payload
 Start: boot
-Running: name auto-ps5-mvfg.elf; lock /data/ps5-fg/state/auto.pid
-Homepage: https://github.com/hadobedo/ps5-mvfg
-Filename: apps/ps5_mvfg/ps5_mvfg_test32.elf
-Size: 20371328
-SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
+Running: name ps5-fg-ng.elf; lock /data/ps5-fg-ng/state/loader.pid; stop /data/ps5-fg-ng/stop
 Update: takeover
-Author: Sword_PDF & Nicks_Works
-Depiction: Frame generation injected into a PS5 game on a jailbroken PS5 Pro: 40 -> 120 fps with its own motion-vector frame generation (the game's motion vectors and depth, like FSR 3 / DLSS frame generation), and 30 -> 60 with Lossless Scaling's frame generation. Research code.
+Homepage: https://github.com/Swordpdf/ps5-fgng
+Replaces: ps5_mvfg
+Filename: apps/ps5_fgng/ps5_fgng_1.0.0_9b79acc5.elf
+Size: 1518800
+SHA256: 9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156
+Depiction: Frame generation for a PS5 game, on a jailbroken PS5 or PS5 Pro. 40 → 120 or 60 → 120 on a 120 Hz screen, 30 → 60 on a 60 Hz one. Set it from the game's own menu, or from your phone.
  .
- The 120 builds use the motion-vector generator by default, in SDR and HDR (before v0.5 SDR started on Lossless Scaling's LSFG unless /data/ps5-fg-mvfg existed). The in-game menu's Generator row switches live between MOTION, LSFG (/data/ps5-fg-lsfg), FSR3 (/data/ps5-fg-fsr3, AMD FidelityFX FSR 3.1 Optical Flow + Frame Interpolation — see docs/fsr3.md). (HYBRID, FSR3's frame with LSFG's HUD pixels, is gone: the exact UI masks keep the HUD of every generator; an old /data/ps5-fg-hybrid runs as FSR3.)
+ Download · Getting started · LSFG 4.0 · Reference
+Readme: apps/ps5_fgng/README_7a16bc96.md
+
+Package: puffco
+Version: 1.0.4
+Date: 2026-12-23
+Name: Vice City Vapor
+Description: Control a Puffco Peak Pro over the PS5's own Bluetooth. Don't install it alongside FruitDabs
+Depiction: Pair your Peak Pro once, then use the in-game phone like the Puffco app. Home shows your Peak Pro lit in the heat profile's colour, with your profile, battery, bowl temperature and total dabs. Press Start and it turns into an animated heat screen: an arc that grows as the chamber heats, smoke pouring off it, a countdown while the cycle runs, and DONE at the end. Edit your four profiles (temperature, duration, vapor control, colour on a colour wheel), set the lantern's colour and animation, brightness and stealth mode, and see your dabs a day. Reconnects by itself after the first pairing, and stays connected until you disconnect.
  .
- ...
-Readme: apps/ps5_mvfg/README_0a0d0f53.md
+ What's new: CHANGELOG.md
+Changes: Vice City Vapor now takes turns with other Bluetooth apps.
+ - It claims the PS5's Bluetooth while connected (FruitBasket 0.3.7's turn-taking) and lets it go on Disconnect, Forget or Power off.
+ - If another app that takes turns has it, Connect says which one instead of fighting over it.
+ - Built with the FruitBasket 0.3.7 SDK; runs on FruitBasket 0.3.1 or newer.
+ - Install from FruitBasket on the phone, or send install-vice-city-vapor.elf while FruitBasket runs, then restart GTA VI.
+Author: bennyshoes420
+Icon: apps/puffco/icon_7343f00ba1bf.bc7
+IconSHA256: 7343f00ba1bfca5c4209622ded45bebc546fc93f7f5d9513589caf4b40e6826a
+Host: 0.2.0
+Filename: apps/puffco/puffco_1.0.4_be7f4551.elf
+Size: 1197264
+SHA256: be7f455171fc184db3f94176e1aebfa8e6eb635ef3ee4a3031647850c686e71b
+Readme: apps/puffco/README_a02816d8.md
+
+Package: sixify
+Version: 0.1.3
+Date: 2026-12-19
+Name: Sixify
+Description: Play your Plex music library from the in-game phone
+Depiction: Sixify plays music from your Plex Media Server on the iFruit phone through official FruitBasket 0.2.9. You can put the phone away and keep listening through the TV.
+ .
+ Browse artists, albums, genres and playlists, search by name, or add tracks to a queue. When Netsix plays a video, Sixify pauses for it. Pick one of eight themes and match the home icon or choose it separately.
+Changes: - Browse your Plex music library by artist, album or genre. Search for a track, queue it, and keep listening through the TV after you put the phone away.
+ - Sixify pauses for Netsix video playback and respects a manual pause.
+ - Choose one of eight themes. Match the home icon to your theme or pin a favorite in Settings → App icon. The header updates immediately. Restart FruitBasket to apply the home icon.
+ Requires FruitBasket 0.2.9 on PS5 and a Plex Media Server. Enable App audio. Keep your existing Plex configuration when updating. Installation, Plex setup and previews
+ Thanks to Nick’s Works for FruitBasket and FruityFish (now FruityMusic), the basis of the original Plexify radio app. Credits
+Author: Bentley734
+Icon: apps/sixify/icon_7d48c08a4b78.bc7
+IconSHA256: 7d48c08a4b78b40506020ae2c33896ed8f56368e444e6629ed42af0891f460d9
+Filename: apps/sixify/sixify_0.1.3_71e5ed34.elf
+Size: 35347720
+SHA256: 71e5ed34e752e97a7158d5805635c3454dec37ed752ae6653698c2b15dcb29ef
+Readme: apps/sixify/README_1f778290.md
 
 Package: t3reader
-Version: 0.1.1
-Date: 2026-12-16
+Version: 0.1.2
+Date: 2026-12-25
 Name: T3 Code
 Description: Chat, review pull requests and check usage with T3 Code on your PC
 Depiction: The T3 Code mobile app on the phone in GTA VI. Built with FruitBasket’s React Native SDK.
@@ -205,13 +549,34 @@ Depiction: The T3 Code mobile app on the phone in GTA VI. Built with FruitBasket
  You can start a thread, reply with the PS5 keyboard, handle approvals, review pull requests and check usage. The app runs on your PS5 and connects to T3 on your PC.
  .
  Use a trusted LAN. The connection is unencrypted. Someone on the network could read your messages or change requests, including actions on your repos.
-Changes: Enter your PC’s address and pairing code with the PS5 keyboard. Edit the example address to match your PC before connecting. Use a trusted LAN because the connection is unencrypted.
- Live updates now refresh Chats as well as open conversations. Settled threads leave the list. L1 and R1 reach Settings.
+Changes: - Fixed "Connection lost" showing when your chat list is slow to load. It now waits up to 60 seconds, and says T3 is taking too long if it still doesn't load
 Author: Nicks_Works
 Icon: apps/t3reader/icon_0380c29f1f7f.bc7
 IconSHA256: 0380c29f1f7f49c26e40699d8d0a4e09334a206cde910cabc1b07d1c233a2de6
-Filename: apps/t3reader/t3reader_0.1.1_835a4e98.elf
-Size: 13576312
-SHA256: 835a4e98b9b1b3d9a97bda9ad480e4c03c1f4cd582736d2775e304887ef2253c
-Readme: apps/t3reader/README_fba7a4ca.md
+Filename: apps/t3reader/t3reader_0.1.2_57c2c124.elf
+Size: 13557456
+SHA256: 57c2c124c624d12ef15d118a9cda3b9a878135a7fade53c16b875856156fd36f
+Readme: apps/t3reader/README_68961afb.md
+
+Package: ufoairsupport
+Version: 1.0.3
+Date: 2026-12-20
+Name: UFO 空援
+Description: 仅限室外：一键呼叫 UFO 空中支援，真体积红光束、天雷与反重力清除追捕警车、直升机与敌对目标
+Depiction: Open UFO 空援 on your in-game iFruit phone outdoors and press Cross to call a private UFO overhead. Pick from 5 effect styles — native volumetric red lasers, lightning, anti-gravity lift, double purge, or Story Beam — to clear pursuing police vehicles, helicopters, and hostile NPCs while protecting the player, partner, personal vehicles, and mission entities (12 m vehicle / 4 m foot safety radius).
+ .
+ 露天室外打开手机「UFO 空援」，按 × 呼叫飞碟；支持 5 种特效模式（原生体积激光、天雷、反重力、双满贯、剧情光束）与白天自动阴天薄雾，清除周边追捕警车、直升机与敌对目标，始终保护主角、同伴、个人座驾与任务目标（车辆 12 米 / 徒步 4 米安全距离）。
+Changes: - 必须先安装并运行 FruitBasket v0.3.3（在启动 GTA VI 之前运行），再发送本发行版的 install-ufoairsupport.elf 到 PS5（端口 9021），即可自动安装或覆盖升级至 v1.0.3（无需卸载旧版）。
+ - Requires FruitBasket v0.3.3 running BEFORE launching GTA VI, then send install-ufoairsupport.elf to your PS5 (9021) once to install or upgrade in place.
+ - 彻底解决暴雨/高湿天气飞碟灭灯问题：切换至官方无湿度同步位模型 prop_am_light_ufo_01a（0xB724BA3B / 0x0FE0916FD0A26A71），保留完整 57 盏船腹灯与 200 m 蓝色下照基础灯组（0/57 湿度同步位），雨天与白天均保持明亮。
+ - 干爽暗厚云 + 低压轻雾白天氛围（06:00–19:59）：改用原生 AM_Overcast（0x5EBC0DF0，干爽厚云）叠加 W_MOD_atmos_midLowPressure（0x995B6359，强吸光暗云 + 轻雾，零降雨、零狂风飞屑），离场后 3 秒内平滑恢复原天气与原强度；夜晚（20:00–05:59）完全不改动天气。
+ - 天气与共享时间循环槽防抢占加固：新增 5 个可选时间循环原生入口（共 122 项入口，含 30 项可选），所有写入前先核验持有、目标与冻结状态，遇任务或第三方修改器接管立即让路、绝不误覆写，并修复连续呼叫读回失败边角状态。
+ ...
+Author: bemfavivaEC807E52
+Icon: apps/ufoairsupport/icon_413ae692a277.bc7
+IconSHA256: 413ae692a277daa086b1f720b383801c6cc53eab07f32835ea3322d3d371829d
+Filename: apps/ufoairsupport/ufoairsupport_1.0.3_d84ffc8b.elf
+Size: 438472
+SHA256: d84ffc8b5f2506d99f315d91fd5d932a62695cde439473fbba5373f1b2d9ae74
+Readme: apps/ufoairsupport/README_205cda97.md
 

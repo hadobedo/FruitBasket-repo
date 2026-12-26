@@ -24,7 +24,7 @@ Packages here must be free software: source public under an OSI-approved license
    `{"slug": "myapp", "github": "you/MyApp", "install": "install-myapp.elf"}`.
    `slug` is your app's slug. Say in the PR where the source and license are.
 
-Once it's listed, each new release should show up here within the hour. The app's page in FruitBasket fills itself
+Once it's listed, each new release should usually show up here within about an hour. The app's page in FruitBasket fills itself
 in: its description from the start of your README, What's New from your release notes, and a README page. See
 [the store docs](https://github.com/hadobedo/FruitBasket/blob/main/docs/store.md) for what comes from where.
 
@@ -51,13 +51,29 @@ Every ELF here is built from public source. Each release's source is tagged in i
 
 | package | source | license |
 | --- | --- | --- |
-| `phoned`, `fruitbasket`, `hello`, `mvfg` | [FruitBasket](https://github.com/hadobedo/FruitBasket) | GPL-3.0 |
+| `phoned`, `fruitbasket`, `hello`, `fgng` | [FruitBasket](https://github.com/hadobedo/FruitBasket) | GPL-3.0 |
 | `fruityfish`, `fruityfish_radio` | [FruityMusic](https://github.com/hadobedo/FruityMusic) | GPL-3.0 |
 | `pedswap` | [PedSwitcher](https://github.com/hadobedo/PedSwitcher) | GPL-3.0 |
 | `gullybird` | [Gully Bird](https://github.com/hadobedo/GullyBird) | GPL-3.0 |
 | `digamma` | [Digamma](https://github.com/Bentley734/Digamma) by Bentley734 | GPL-3.0 |
+| `digammarn` | [Digamma RN](https://github.com/Bentley734/Digamma-RN) by Bentley734 | GPL-3.0 |
+| `sixify` | [Sixify](https://github.com/Bentley734/Sixify) by Bentley734 | GPL-3.0 |
+| `plexvideo` | [Netsix](https://github.com/Bentley734/Netsix) by Bentley734 | GPL-3.0 |
+| `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) by rigid94 | GPL-3.0 |
+| `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) by rigid94 | GPL-3.0 |
+| `fruitchess` | [FruitChess](https://github.com/rigid94/FruitChess) by rigid94 | GPL-3.0 |
+| `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) by rigid94 | GPL-3.0 |
+| `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) by rigid94 | GPL-2.0-or-later; links NetSurf (GPL-2.0-only) |
+| `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) by rigid94 | GPL-3.0 |
+| `fruitscores` | [FruitScores](https://github.com/rigid94/FruitScores) by rigid94 | GPL-3.0 |
+| `fruitstats` | [FruitStats](https://github.com/rigid94/FruitStats) by rigid94 | GPL-3.0 |
+| `fruitweather` | [FruitWeather](https://github.com/rigid94/FruitWeather) by rigid94 | GPL-3.0 |
+| `fruitdoom` | [FruitDoom](https://github.com/rigid94/FruitDoom) by rigid94, with [Freedoom: Phase 1](https://freedoom.github.io/) | GPL-3.0; Freedoom BSD-3-Clause |
+| `ufoairsupport` | [UFO Air Support](https://github.com/bemfavivaEC807E52/gtavi-ps5-ufo-air-support) by bemfavivaEC807E52 | GPL-3.0 |
+| `ps5_fgng` | [FGNG](https://github.com/Swordpdf/ps5-fgng) by Swordpdf | GPL-3.0 |
+| `fruitslice` | [FruitSlice](https://github.com/rigid94/FruitSlice) by rigid94 | GPL-3.0 |
 | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) by rigid94 | GPL-3.0 |
-| `ps5_mvfg` | [ps5-mvfg (fork)](https://github.com/hadobedo/ps5-mvfg) (`ps5_mvfg_testNN.elf` = tag `base-ps5-testNN`), from Sword_PDF's [ps5-mvfg](https://github.com/mastersword64/ps5-mvfg) | GPL-3.0 |
+| `puffco` | [Vice City Vapor](https://github.com/bennyshoes420/vice-city-vapor) by bennyshoes420 | GPL-3.0 |
 
 ## License
 

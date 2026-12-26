@@ -1,0 +1,21 @@
+# The hour between two store updates. update.yml starts this at its end, and this starts update.yml again.
+# It waits in the "hourly" environment, whose wait timer (Settings, Environments) needs no runner. It runs on the
+# `timer` branch, which holds only this file, so main's commits don't show a check that is always waiting.
+name: hourly
+on: workflow_dispatch
+permissions:
+  actions: write   # (to start the update)
+jobs:
+  wait:
+    runs-on: ubuntu-24.04
+    environment:
+      name: hourly
+      deployment: false   # (only for its wait timer)
+    steps:
+      - name: Start the update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          newest=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/hourly.yml/runs?branch=timer&per_page=1" --jq '.workflow_runs[0].id')
+          [ "$newest" = "$GITHUB_RUN_ID" ] || { echo "run $newest is newer and starts the update"; exit 0; }
+          gh workflow run update.yml -R "$GITHUB_REPOSITORY" --ref main
