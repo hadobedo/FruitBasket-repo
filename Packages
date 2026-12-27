@@ -308,6 +308,31 @@ Size: 14694480
 SHA256: 74ba78b3ee42ca3267e2cdca5dfa9ac21df2d8b9bcc14b91e7aed012e6f8b21f
 Readme: apps/fruitsurf/README_4ab295df.md
 
+Package: fruittube
+Version: 1.1
+Date: 2026-12-27
+Name: FruitTube
+Description: Anonymous YouTube on the phone screen, with SponsorBlock skipping
+Depiction: An unofficial YouTube player for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. Search or open Trending on the in-game phone, pick a video, and it plays on the phone's screen with the sound through the TV. Live broadcasts play too.
+ .
+ FruitTube is not made by, endorsed by or connected to YouTube, Google, Rockstar, Take-Two or SponsorBlock.
+ .
+ It intentionally has no Google login and no YouTube API key. Search and the video streams come through public Invidious servers, or your own; SponsorBlock data comes from SponsorBlock's public API. Videos play on the phone's own screen. Nothing opens the PS5 browser.
+Changes: FruitTube no longer depends on one server. If the server it uses goes down or stops answering, it moves on to another by itself.
+ - New Server page, opened from Browse: leave it on Automatic, pick one server, or add your own
+ - Searches, Trending and videos fall back separately, since many public servers answer searches but don't give videos to apps
+ - If none of the servers in the app can help, it looks in the public Invidious directory for new ones, without needing an update
+ - When you pick a server, it is the only one asked, so your searches go nowhere else
+ - Check servers shows what each one can do right now
+ ...
+Author: rigid94
+Icon: apps/fruittube/icon_cd63f4b86952.bc7
+IconSHA256: cd63f4b86952634cef9677e57830f36e4b535ec59896c716e858c6cbf542d24a
+Filename: apps/fruittube/fruittube_1.1_c12e2b7d.elf
+Size: 5561664
+SHA256: c12e2b7dfa069c593ea84e772c1e0bd706d99db538a2f29f288e6aa86c204f37
+Readme: apps/fruittube/README_9d8bef01.md
+
 Package: fruitweather
 Version: 0.1.2
 Date: 2026-12-19
