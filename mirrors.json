@@ -21,5 +21,6 @@
  {"slug": "fruitdoom", "github": "rigid94/FruitDoom", "install": "install-fruitdoom.elf", "author": "rigid94"},
  {"slug": "ufoairsupport", "github": "bemfavivaEC807E52/gtavi-ps5-ufo-air-support", "install": "install-ufoairsupport.elf", "author": "bemfavivaEC807E52"},
  {"slug": "fruitslice", "github": "rigid94/FruitSlice", "install": "install-fruitslice.elf", "author": "rigid94"},
+ {"slug": "fruittube", "github": "rigid94/FruitTube", "install": "install-fruittube.elf", "author": "rigid94"},
  {"slug": "puffco", "github": "bennyshoes420/vice-city-vapor", "install": "install-vice-city-vapor.elf", "author": "bennyshoes420", "description": "Control a Puffco Peak Pro over the PS5's own Bluetooth. Don't install it alongside FruitDabs"}
 ]
